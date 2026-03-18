@@ -9,7 +9,7 @@ export default function Hero() {
       {/* Background image */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/hero-lp-turim.jpg')" }}
+        style={{ backgroundImage: "url('/hero-lp-turim.webp')" }}
       />
 
       {/* Overlays */}
@@ -23,7 +23,7 @@ export default function Hero() {
       >
 
         {/* Badge — after navbar clearance */}
-        <div className="pt-24 sm:pt-28 md:pt-32">
+        <div className="pt-48 sm:pt-52 md:pt-56">
           <div
             className="anim-up inline-flex items-center gap-2 rounded-full border border-[#F7D85A]/55 px-4 py-1.5"
             style={{ animationDelay: "150ms" }}
@@ -38,34 +38,33 @@ export default function Hero() {
         {/* Main content — vertically centered in remaining space */}
         <div className="flex flex-1 flex-col justify-center gap-4 py-6 sm:gap-5 lg:max-w-[55%] xl:max-w-[50%]">
 
-          {/* Headline */}
-          <h1
-            className="anim-up font-display font-bold leading-[1.06] tracking-tight text-white"
-            style={{
-              fontSize: "clamp(1.8rem, 4.5vw, 3.6rem)",
-              maxWidth: "18ch",
-              animationDelay: "260ms",
-            }}
-          >
-            Representação Comercial{" "}
-            <br className="hidden sm:block" />
-            e <span className="text-[#6BC2A0]">Agronegócio</span>
-          </h1>
+          {/* Headline + Description — paragraph constrained to title width */}
+          <div className="flex w-fit flex-col gap-4 sm:gap-5">
+            <h1
+              className="anim-up font-display font-bold leading-[1.06] tracking-tight text-white"
+              style={{
+                fontSize: "clamp(1.8rem, 4.5vw, 3.6rem)",
+                animationDelay: "260ms",
+              }}
+            >
+              <span className="whitespace-nowrap">Representação Comercial</span>
+              <br />
+              e <span className="text-[#6BC2A0]">Agronegócio</span>
+            </h1>
 
-          {/* Description */}
-          <p
-            className="anim-up font-body font-light leading-relaxed text-white/70"
-            style={{
-              fontSize: "clamp(0.85rem, 1.4vw, 1.05rem)",
-              maxWidth: "48ch",
-              textAlign: "justify",
-              animationDelay: "380ms",
-            }}
-          >
-            Representação comercial de produtos agrícolas, assessoria
-            especializada, comércio de cereais e insumos. Atendemos produtores
-            rurais com excelência e compromisso há mais de uma década.
-          </p>
+            <p
+              className="anim-up font-body font-light leading-relaxed text-white/70"
+              style={{
+                fontSize: "clamp(0.85rem, 1.4vw, 1.05rem)",
+                textAlign: "justify",
+                animationDelay: "380ms",
+              }}
+            >
+              Representação comercial de produtos agrícolas, assessoria
+              especializada, comércio de cereais e insumos. Atendemos produtores
+              rurais com excelência e compromisso há mais de uma década.
+            </p>
+          </div>
 
           {/* Buttons */}
           <div
