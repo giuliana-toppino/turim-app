@@ -13,32 +13,50 @@ const navLinks = [
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
     return () => { document.body.style.overflow = ""; };
   }, [mobileOpen]);
 
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 60);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
     <>
-      <nav className="fixed top-0 left-0 right-0 z-50 py-4 md:py-5">
+      <nav className={`fixed top-0 left-0 right-0 z-50 py-4 transition-all duration-300 md:py-5 ${scrolled ? "navbar-glass !py-3 md:!py-4" : ""}`}>
         <div
           className="mx-auto flex max-w-7xl items-center justify-between"
           style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
         >
           {/* Logo */}
-          <a href="#inicio" className="relative z-[60] flex shrink-0 items-center gap-2">
-            <Image
-              src="/turim-icon.png"
-              alt="Grupo Turim"
-              width={36}
-              height={36}
-              className="h-8 w-8 brightness-0 invert md:h-9 md:w-9"
-              priority
-            />
-            <span className="hidden font-display text-xl font-bold text-white md:block">
-              Grupo Turim
-            </span>
+          <a href="#inicio" className="relative z-[60] flex shrink-0 items-center">
+            <div className="relative h-10 md:h-12">
+              {/* Logo colorida (base) — escudo sempre visível */}
+              <Image
+                src="/logo-turim.png"
+                alt="Grupo Turim"
+                width={180}
+                height={50}
+                className="h-10 w-auto md:h-12"
+                priority
+              />
+              {/* Logo branca por cima, recortada só no texto (esconde o escudo branco) */}
+              <Image
+                src="/logo-turim.png"
+                alt=""
+                width={180}
+                height={50}
+                className={`absolute inset-0 h-10 w-auto md:h-12 brightness-0 invert transition-opacity duration-300 ${scrolled ? "opacity-0" : "opacity-100"}`}
+                style={{ clipPath: "inset(0 0 0 20%)" }}
+                aria-hidden="true"
+              />
+            </div>
           </a>
 
           {/* Desktop Links */}
@@ -48,9 +66,13 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 className={`rounded-lg px-4 py-2 font-body text-sm font-medium tracking-wide transition-colors duration-300 xl:px-5 ${
-                  i === 0
-                    ? "text-[#F7D85A]"
-                    : "text-white/85 hover:text-white"
+                  scrolled
+                    ? i === 0
+                      ? "text-verde-medio"
+                      : "text-gray-600 hover:text-gray-900"
+                    : i === 0
+                      ? "text-[#F7D85A]"
+                      : "text-white/85 hover:text-white"
                 }`}
               >
                 {link.label}
@@ -77,9 +99,9 @@ export default function Navbar() {
             className="relative z-[60] flex h-11 w-11 flex-col items-center justify-center gap-1.5 lg:hidden"
             aria-label="Menu"
           >
-            <span className={`block h-0.5 w-6 rounded-full bg-white transition-all duration-300 ${mobileOpen ? "translate-y-[5px] rotate-45" : ""}`} />
-            <span className={`block h-0.5 w-6 rounded-full bg-white transition-all duration-300 ${mobileOpen ? "opacity-0" : ""}`} />
-            <span className={`block h-0.5 w-6 rounded-full bg-white transition-all duration-300 ${mobileOpen ? "-translate-y-[5px] -rotate-45" : ""}`} />
+            <span className={`block h-0.5 w-6 rounded-full transition-all duration-300 ${mobileOpen ? "translate-y-[5px] rotate-45 bg-white" : scrolled ? "bg-gray-800" : "bg-white"}`} />
+            <span className={`block h-0.5 w-6 rounded-full transition-all duration-300 ${mobileOpen ? "opacity-0 bg-white" : scrolled ? "bg-gray-800" : "bg-white"}`} />
+            <span className={`block h-0.5 w-6 rounded-full transition-all duration-300 ${mobileOpen ? "-translate-y-[5px] -rotate-45 bg-white" : scrolled ? "bg-gray-800" : "bg-white"}`} />
           </button>
         </div>
       </nav>
