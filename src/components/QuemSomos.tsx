@@ -74,24 +74,26 @@ export default function QuemSomos() {
             </p>
 
             {/* Pilares */}
-            <div className="mt-8 grid grid-cols-3 gap-4">
+            <div className="mt-10 grid grid-cols-3 gap-6">
               {[
-                { icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z", label: "Qualidade" },
-                { icon: "M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z", label: "Confiança" },
-                { icon: "M13 10V3L4 14h7v7l9-11h-7z", label: "Resultado" },
-              ].map(({ icon, label }) => (
-                <div
-                  key={label}
-                  className="flex flex-col items-center gap-2 rounded-xl border border-gray-100 bg-gray-50/60 px-3 py-4 text-center"
-                >
-                  <div className="flex h-10 w-10 items-center justify-center rounded-full bg-verde-medio/10">
+                { icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z", label: "Qualidade", desc: "Excelência em cada entrega" },
+                { icon: "M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z", label: "Confiança", desc: "Parceria com o produtor" },
+                { icon: "M13 10V3L4 14h7v7l9-11h-7z", label: "Resultado", desc: "Performance no campo" },
+              ].map(({ icon, label, desc }) => (
+                <div key={label} className="flex flex-col items-start gap-3 border-l-2 border-verde-medio/40 pl-5">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-verde-medio/10">
                     <svg className="h-5 w-5 text-verde-medio" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
                       <path strokeLinecap="round" strokeLinejoin="round" d={icon} />
                     </svg>
                   </div>
-                  <span className="font-body text-xs font-semibold tracking-wide text-gray-700">
-                    {label}
-                  </span>
+                  <div>
+                    <span className="block font-body text-[0.85rem] font-bold text-gray-900">
+                      {label}
+                    </span>
+                    <span className="mt-0.5 block font-body text-[0.78rem] text-gray-500">
+                      {desc}
+                    </span>
+                  </div>
                 </div>
               ))}
             </div>
