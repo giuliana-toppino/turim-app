@@ -5,91 +5,6 @@ import Image from "next/image";
 export default function QuemSomos() {
   return (
     <section id="sobre" className="relative overflow-hidden bg-white py-24 sm:py-32">
-      {/* Marca d'água de planta - SVG decorativo */}
-      <svg
-        className="pointer-events-none absolute -right-32 top-0 h-[800px] w-[800px] opacity-[0.04]"
-        viewBox="0 0 800 800"
-        fill="none"
-        aria-hidden="true"
-      >
-        {/* Caule principal */}
-        <path
-          d="M400 750 C400 600, 390 500, 400 350 C410 200, 400 100, 400 50"
-          stroke="#1B5E3B"
-          strokeWidth="4"
-          fill="none"
-        />
-        {/* Folha direita grande */}
-        <path
-          d="M400 350 C450 320, 550 280, 600 200 C550 260, 460 300, 400 350Z"
-          fill="#1B5E3B"
-        />
-        <path
-          d="M400 350 C440 330, 530 290, 580 220"
-          stroke="#1B5E3B"
-          strokeWidth="1.5"
-          fill="none"
-        />
-        {/* Folha esquerda grande */}
-        <path
-          d="M400 450 C350 420, 250 380, 200 300 C250 360, 340 400, 400 450Z"
-          fill="#1B5E3B"
-        />
-        <path
-          d="M400 450 C360 430, 270 390, 220 320"
-          stroke="#1B5E3B"
-          strokeWidth="1.5"
-          fill="none"
-        />
-        {/* Folha direita menor */}
-        <path
-          d="M400 550 C430 530, 500 500, 540 440 C500 480, 440 510, 400 550Z"
-          fill="#1B5E3B"
-        />
-        {/* Folha esquerda menor */}
-        <path
-          d="M400 250 C370 230, 300 200, 260 140 C300 180, 360 210, 400 250Z"
-          fill="#1B5E3B"
-        />
-        {/* Folha direita alta */}
-        <path
-          d="M400 200 C440 170, 520 120, 560 60 C510 110, 440 160, 400 200Z"
-          fill="#1B5E3B"
-        />
-        {/* Folha esquerda baixa */}
-        <path
-          d="M400 620 C360 600, 280 560, 240 500 C280 540, 350 580, 400 620Z"
-          fill="#1B5E3B"
-        />
-      </svg>
-
-      {/* Segunda planta no canto esquerdo inferior */}
-      <svg
-        className="pointer-events-none absolute -left-20 bottom-0 h-[600px] w-[600px] opacity-[0.03] rotate-12"
-        viewBox="0 0 800 800"
-        fill="none"
-        aria-hidden="true"
-      >
-        <path
-          d="M400 750 C400 600, 410 500, 400 300"
-          stroke="#1B5E3B"
-          strokeWidth="4"
-          fill="none"
-        />
-        <path
-          d="M400 400 C450 370, 540 330, 580 260 C530 310, 450 360, 400 400Z"
-          fill="#1B5E3B"
-        />
-        <path
-          d="M400 500 C350 470, 260 430, 220 360 C260 410, 340 460, 400 500Z"
-          fill="#1B5E3B"
-        />
-        <path
-          d="M400 320 C360 290, 290 250, 250 180 C290 230, 350 270, 400 320Z"
-          fill="#1B5E3B"
-        />
-      </svg>
-
       <div
         className="mx-auto max-w-7xl"
         style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
@@ -98,14 +13,25 @@ export default function QuemSomos() {
           {/* Imagem do produtor */}
           <div className="relative flex shrink-0 justify-center lg:w-[42%]">
             <div className="relative">
-              {/* Moldura decorativa atrás */}
-              <div className="absolute -bottom-4 -right-4 h-full w-full rounded-2xl border-2 border-verde-medio/20" />
+              {/* Bloco verde com gradiente (inferior esquerdo) */}
+              <div
+                className="absolute -bottom-5 -left-5 h-[65%] w-[65%] rounded-2xl"
+                style={{ background: "linear-gradient(135deg, #14432A 0%, #1B5E3B 60%, #3E9A7A 100%)" }}
+              />
+              {/* Padrão de pontos decorativo (superior direito) */}
+              <div
+                className="absolute -top-6 -right-6 h-[45%] w-[45%] opacity-20"
+                style={{
+                  backgroundImage: "radial-gradient(circle, #1B5E3B 1.5px, transparent 1.5px)",
+                  backgroundSize: "12px 12px",
+                }}
+              />
               <Image
-                src="/farmer-turim.png"
-                alt="Produtor rural parceiro do Grupo Turim"
+                src="/farmer-turim.jpg"
+                alt="Produtora rural parceira do Grupo Turim"
                 width={500}
                 height={620}
-                className="relative z-10 h-auto w-full max-w-[420px] rounded-2xl object-cover"
+                className="relative z-10 h-auto w-full max-w-[420px] rounded-2xl object-cover shadow-xl"
               />
             </div>
           </div>
