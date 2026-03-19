@@ -13,17 +13,21 @@ export default function QuemSomos() {
           {/* Imagem do produtor */}
           <div className="relative flex shrink-0 justify-center lg:w-[42%]">
             <div className="relative">
-              {/* Bloco verde com gradiente (inferior esquerdo) */}
+              {/* Bloco verde sólido atrás */}
               <div
-                className="absolute -bottom-5 -left-5 h-[65%] w-[65%] rounded-2xl"
-                style={{ background: "linear-gradient(135deg, #14432A 0%, #1B5E3B 60%, #3E9A7A 100%)" }}
-              />
-              {/* Padrão de pontos decorativo (superior direito) */}
+                className="absolute -bottom-6 -left-6 h-full w-full rounded-3xl shadow-lg"
+                style={{ background: "linear-gradient(160deg, #14432A 0%, #1B5E3B 100%)" }}
+              >
+                {/* Detalhe dourado no canto inferior esquerdo */}
+                <div className="absolute bottom-4 left-4 h-12 w-12 rounded-full border-2 border-amarelo-claro/50" />
+                <div className="absolute bottom-7 left-7 h-5 w-5 rounded-full bg-amarelo-claro/30" />
+              </div>
+              {/* Pontos decorativos (superior direito) */}
               <div
-                className="absolute -top-6 -right-6 h-[45%] w-[45%] opacity-20"
+                className="absolute -top-8 -right-8 h-[40%] w-[40%] opacity-15"
                 style={{
-                  backgroundImage: "radial-gradient(circle, #1B5E3B 1.5px, transparent 1.5px)",
-                  backgroundSize: "12px 12px",
+                  backgroundImage: "radial-gradient(circle, #14432A 1.5px, transparent 1.5px)",
+                  backgroundSize: "14px 14px",
                 }}
               />
               <Image
