@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import QuemSomos from "@/components/QuemSomos";
 import SobreNos from "@/components/SobreNos";
 
 export default function Home() {
@@ -7,6 +8,7 @@ export default function Home() {
     <>
       <Navbar />
       <Hero />
+      <QuemSomos />
       <SobreNos />
     </>
   );

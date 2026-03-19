@@ -36,14 +36,14 @@ export default function Navbar() {
         >
           {/* Logo */}
           <a href="#inicio" className="relative z-[60] flex shrink-0 items-center">
-            <div className="relative h-10 md:h-12">
+            <div className={`relative transition-all duration-300 ${scrolled ? "h-8 md:h-9" : "h-10 md:h-12"}`}>
               {/* Logo colorida (base) — escudo sempre visível */}
               <Image
                 src="/logo-turim.png"
                 alt="Grupo Turim"
                 width={180}
                 height={50}
-                className="h-10 w-auto md:h-12"
+                className={`w-auto transition-all duration-300 ${scrolled ? "h-8 md:h-9" : "h-10 md:h-12"}`}
                 priority
               />
               {/* Logo branca por cima, recortada só no texto (esconde o escudo branco) */}
@@ -52,7 +52,7 @@ export default function Navbar() {
                 alt=""
                 width={180}
                 height={50}
-                className={`absolute inset-0 h-10 w-auto md:h-12 brightness-0 invert transition-opacity duration-300 ${scrolled ? "opacity-0" : "opacity-100"}`}
+                className={`absolute inset-0 w-auto brightness-0 invert transition-all duration-300 ${scrolled ? "h-8 md:h-9 opacity-0" : "h-10 md:h-12 opacity-100"}`}
                 style={{ clipPath: "inset(0 0 0 20%)" }}
                 aria-hidden="true"
               />

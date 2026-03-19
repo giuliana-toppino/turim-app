@@ -67,7 +67,7 @@ export default function SobreNos() {
 
   return (
     <section
-      id="sobre"
+      id="historia"
       ref={sectionRef}
       className="relative overflow-hidden bg-white"
       style={{ padding: "clamp(4rem, 8vw, 8rem) 0" }}
