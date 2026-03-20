@@ -74,43 +74,20 @@ export default function QuemSomos() {
             </p>
 
             {/* Pilares */}
-            <div className="mt-10 grid grid-cols-3 gap-5">
+            <div className="mt-10 flex items-center gap-10">
               {[
-                { icon: "M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z", label: "Qualidade", desc: "Excelência em cada entrega" },
-                { icon: "M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z", label: "Confiança", desc: "Parceria com o produtor" },
-                { icon: "M13 10V3L4 14h7v7l9-11h-7z", label: "Resultado", desc: "Performance no campo" },
-              ].map(({ icon, label, desc }) => (
-                <div
-                  key={label}
-                  className="group relative rounded-xl bg-white px-5 py-5 transition-all duration-300 hover:-translate-y-1"
-                  style={{
-                    boxShadow: "0 1px 3px rgba(0,0,0,0.06), 0 6px 16px rgba(20,67,42,0.06)",
-                    borderLeft: "3px solid #3E9A7A",
-                  }}
-                >
-                  {/* Fundo gradiente sutil no hover */}
-                  <div className="pointer-events-none absolute inset-0 rounded-xl bg-gradient-to-br from-verde-medio/5 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                  <div className="relative flex flex-col items-start gap-3">
-                    <div
-                      className="flex h-11 w-11 items-center justify-center rounded-xl transition-shadow duration-300 group-hover:shadow-md"
-                      style={{
-                        background: "linear-gradient(135deg, #3E9A7A 0%, #1B5E3B 100%)",
-                        boxShadow: "0 2px 8px rgba(62,154,122,0.25)",
-                      }}
-                    >
-                      <svg className="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d={icon} />
-                      </svg>
-                    </div>
-                    <div>
-                      <span className="block font-body text-[0.85rem] font-bold text-gray-900">
-                        {label}
-                      </span>
-                      <span className="mt-0.5 block font-body text-[0.75rem] leading-snug text-gray-400">
-                        {desc}
-                      </span>
-                    </div>
+                { label: "Qualidade" },
+                { label: "Confiança" },
+                { label: "Resultado" },
+              ].map(({ label }, i) => (
+                <div key={label} className="flex items-center gap-10">
+                  <div className="flex items-center gap-2.5">
+                    <div className="h-2 w-2 rounded-full bg-verde-medio" />
+                    <span className="font-body text-sm font-semibold tracking-wide text-gray-800">
+                      {label}
+                    </span>
                   </div>
+                  {i < 2 && <div className="h-4 w-px bg-gray-200" />}
                 </div>
               ))}
             </div>
