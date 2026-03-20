@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
 import Image from "next/image";
 
 const servicos = [
@@ -51,12 +51,73 @@ const servicos = [
   },
 ];
 
+const AUTOPLAY_INTERVAL = 5000;
+
 export default function Servicos() {
   const [active, setActive] = useState(0);
+  const [isVisible, setIsVisible] = useState(false);
+  const [paused, setPaused] = useState(false);
+  const [progress, setProgress] = useState(0);
+  const sectionRef = useRef<HTMLElement>(null);
+  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const progressRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const selected = servicos[active];
 
+  const startAutoplay = useCallback(() => {
+    if (timerRef.current) clearInterval(timerRef.current);
+    if (progressRef.current) clearInterval(progressRef.current);
+    setProgress(0);
+
+    const step = 50;
+    let elapsed = 0;
+    progressRef.current = setInterval(() => {
+      elapsed += step;
+      setProgress(elapsed / AUTOPLAY_INTERVAL);
+    }, step);
+
+    timerRef.current = setInterval(() => {
+      setActive((prev) => (prev + 1) % servicos.length);
+      elapsed = 0;
+      setProgress(0);
+    }, AUTOPLAY_INTERVAL);
+  }, []);
+
+  // Intersection Observer
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => setIsVisible(entry.isIntersecting),
+      { threshold: 0.3 }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
+
+  // Start/stop autoplay
+  useEffect(() => {
+    if (isVisible && !paused) {
+      startAutoplay();
+    } else {
+      if (timerRef.current) clearInterval(timerRef.current);
+      if (progressRef.current) clearInterval(progressRef.current);
+    }
+    return () => {
+      if (timerRef.current) clearInterval(timerRef.current);
+      if (progressRef.current) clearInterval(progressRef.current);
+    };
+  }, [isVisible, paused, startAutoplay]);
+
+  // Reset progress on manual click
+  const handleSelect = (i: number) => {
+    setActive(i);
+    setPaused(true);
+    setTimeout(() => setPaused(false), AUTOPLAY_INTERVAL);
+    setProgress(0);
+  };
+
   return (
-    <section id="servicos" className="relative overflow-hidden bg-white py-24 sm:py-32">
+    <section ref={sectionRef} id="servicos" className="relative overflow-hidden bg-white py-24 sm:py-32">
       {/* Pontos decorativos */}
       <div
         className="pointer-events-none absolute -right-10 -top-4 h-[30%] w-[20%] opacity-[0.10]"
@@ -89,13 +150,20 @@ export default function Servicos() {
             {servicos.map((s, i) => (
               <button
                 key={s.title}
-                onClick={() => setActive(i)}
-                className={`flex shrink-0 items-center gap-3 rounded-2xl px-5 py-3.5 text-left transition-all duration-300 ${
+                onClick={() => handleSelect(i)}
+                className={`relative flex shrink-0 items-center gap-3 overflow-hidden rounded-2xl px-5 py-3.5 text-left transition-all duration-300 ${
                   active === i
                     ? "bg-green-forest shadow-lg"
                     : "bg-gray-50 hover:bg-gray-100"
                 }`}
               >
+                {/* Barra de progresso */}
+                {active === i && (
+                  <div
+                    className="absolute bottom-0 left-0 h-[3px] bg-amarelo-claro transition-none"
+                    style={{ width: `${progress * 100}%` }}
+                  />
+                )}
                 <div className={`relative h-12 w-12 shrink-0 overflow-hidden rounded-xl ${
                   active === i ? "ring-2 ring-white/30" : "ring-1 ring-gray-200"
                 }`}>

@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function QuemSomos() {
   return (
-    <section id="sobre" className="relative overflow-hidden bg-white py-24 sm:py-32">
+    <section id="sobre" className="relative overflow-hidden py-24 sm:py-32" style={{ background: "#F2F7F0" }}>
       <div
         className="mx-auto max-w-7xl"
         style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}

@@ -1,8 +1,10 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import QuemSomos from "@/components/QuemSomos";
-import SobreNos from "@/components/SobreNos";
 import Servicos from "@/components/Servicos";
+import Diferenciais from "@/components/Diferenciais";
+
+import Contato from "@/components/Contato";
 
 export default function Home() {
   return (
@@ -11,7 +13,8 @@ export default function Home() {
       <Hero />
       <QuemSomos />
       <Servicos />
-      <SobreNos />
+      <Diferenciais />
+      <Contato />
     </>
   );
 }
