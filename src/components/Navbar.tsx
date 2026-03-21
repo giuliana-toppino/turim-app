@@ -8,6 +8,7 @@ const navLinks = [
   { label: "Sobre", href: "#sobre" },
   { label: "Serviços", href: "#servicos" },
   { label: "Unidades", href: "#unidades" },
+  { label: "30 Anos", href: "/30-anos" },
   { label: "Contato", href: "#contato" },
 ];
 
@@ -107,32 +108,34 @@ export default function Navbar() {
       </nav>
 
       {/* Mobile Menu */}
-      {mobileOpen && (
-        <div className="mobile-menu-open fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#14432A]/[0.98] backdrop-blur-md">
-          <div className="flex flex-col items-center gap-6 px-10">
-            <Image src="/turim-icon.webp" alt="" width={52} height={52} className="mb-4 h-12 w-12 opacity-20" aria-hidden="true" />
+      {mobileOpen && (<>
+        <div className="fixed inset-0 z-40 bg-black/40" onClick={() => setMobileOpen(false)} />
+        <div className="mobile-menu-open fixed inset-x-0 top-0 z-50 mx-4 mt-20 overflow-hidden rounded-2xl border border-white/10 bg-[#14432A]/[0.98] shadow-2xl backdrop-blur-md">
+          <div className="flex flex-col gap-1 px-5 py-5">
             {navLinks.map((link, i) => (
               <a
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className={`anim-up font-display text-2xl font-semibold transition-colors sm:text-3xl ${i === 0 ? "text-[#F7D85A]" : "text-white/90 hover:text-[#F7D85A]"}`}
-                style={{ animationDelay: `${i * 80}ms` }}
+                className="group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-white/5"
               >
-                {link.label}
+                <div className={`h-1.5 w-1.5 rounded-full ${i === 0 ? "bg-amarelo-claro" : "bg-white/20 group-hover:bg-verde-claro"}`} />
+                <span className={`font-body text-[0.9rem] font-medium ${i === 0 ? "text-amarelo-claro" : "text-white/80 group-hover:text-white"}`}>
+                  {link.label}
+                </span>
               </a>
             ))}
+            <div className="mx-3 my-2 h-px bg-white/10" />
             <a
               href="#contato"
               onClick={() => setMobileOpen(false)}
-              className="anim-up mt-4 rounded-full bg-[#3E9A7A] px-8 py-3.5 font-body text-sm font-semibold uppercase tracking-widest text-white"
-              style={{ animationDelay: "420ms" }}
+              className="mx-3 flex items-center justify-center rounded-full bg-verde-medio py-2.5 font-body text-[0.82rem] font-semibold text-white"
             >
               Fale Conosco
             </a>
           </div>
         </div>
-      )}
+      </>)}
     </>
   );
 }

@@ -1,0 +1,301 @@
+"use client";
+
+import Image from "next/image";
+
+const timeline = [
+  { year: "1994", text: "Funda\u00E7\u00E3o da Turim Insumos Agr\u00EDcolas Ltda., em 18 de maio. Do sonho de um grupo de empreendedores que visualizou o ramo agr\u00EDcola para a regi\u00E3o Sudoeste do Paran\u00E1 como grande linha mestra de desenvolvimento regional." },
+  { year: "1998", text: "Divis\u00E3o de atividades e os s\u00F3cios permaneceram no ramo de Insumos Agr\u00EDcolas. Parcerias foram necess\u00E1rias para alavancar neg\u00F3cios e expandir regi\u00F5es de abrang\u00EAncia." },
+  { year: "2004", text: "Parceria e redistribui\u00E7\u00E3o exclusiva Bayer para todo o Sudoeste do Paran\u00E1 e mais tarde o Oeste de Santa Catarina." },
+  { year: "2005", text: "Expans\u00E3o estruturada com abertura de novas empresas e oportunidades de neg\u00F3cios. Assim, teve in\u00EDcio o Grupo Turim." },
+  { year: "Hoje", text: "7 unidades em 2 estados, atendendo o Sudoeste do Paran\u00E1 e o Oeste de Santa Catarina. S\u00E3o 30 anos de hist\u00F3ria, de muito amor, dedica\u00E7\u00E3o e trabalho." },
+];
+
+const galeria = [
+  { src: "/evento-brinde.webp", span: true },
+  { src: "/evento-socios2.webp" },
+  { src: "/evento-aplausos.webp" },
+  { src: "/evento-show.webp", span: true },
+  { src: "/evento-buffet.webp" },
+  { src: "/evento-cumprimento.webp" },
+  { src: "/evento-salao.webp", span: true },
+  { src: "/evento-palco.webp" },
+  { src: "/evento-bolo.webp" },
+];
+
+const PLAYLIST_ID = "PLAYLIST_ID";
+
+export default function TrintaAnos() {
+  return (
+    <main className="bg-white">
+      {/* ══════ HERO ══════ */}
+      <section
+        className="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-20"
+        style={{ background: "linear-gradient(160deg, #0c2e1a 0%, #14432A 40%, #1B5E3B 100%)" }}
+      >
+        <div
+          className="pointer-events-none absolute inset-0 opacity-[0.03]"
+          style={{ backgroundImage: "radial-gradient(circle, #fff 1px, transparent 1px)", backgroundSize: "20px 20px" }}
+        />
+
+        <div
+          className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center text-center"
+          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
+        >
+          <Image
+            src="/selo-30-anos.webp"
+            alt="Selo 30 anos Grupo Turim"
+            width={220}
+            height={220}
+            className="mb-8 h-auto w-40 sm:w-48 md:w-56"
+            priority
+          />
+
+          <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-amarelo-claro/30 px-4 py-1.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-amarelo-claro" />
+            <span className="font-body text-[0.65rem] font-medium uppercase tracking-widest text-amarelo-claro">
+              1994 &mdash; 2024
+            </span>
+          </span>
+
+          <h1
+            className="max-w-2xl font-display font-bold leading-[1.08] tracking-tight text-white"
+            style={{ fontSize: "clamp(2rem, 4.5vw, 3.4rem)" }}
+          >
+            30 anos cultivando{" "}
+            <span className="text-amarelo-claro">excel&ecirc;ncia</span> no agroneg&oacute;cio
+          </h1>
+
+          <p className="mt-5 max-w-lg font-body text-[0.95rem] leading-relaxed text-white/50">
+            Do sonho de empreendedores no Sudoeste do Paran&aacute; a um grupo s&oacute;lido presente em 2 estados. Evoluindo e realizando sonhos.
+          </p>
+        </div>
+      </section>
+
+      {/* ══════ HISTÓRIA + SELO ══════ */}
+      <section className="bg-white py-20 sm:py-28">
+        <div
+          className="mx-auto max-w-5xl"
+          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
+        >
+          <div className="flex flex-col gap-10 lg:flex-row lg:gap-16">
+            {/* Selo + Texto */}
+            <div className="flex flex-col items-center text-center lg:w-[35%]">
+              <Image
+                src="/selo-30-anos.webp"
+                alt="Selo 30 anos"
+                width={200}
+                height={200}
+                className="mb-6 h-auto w-40 sm:w-48"
+              />
+              <p className="font-display text-lg font-semibold italic leading-snug text-gray-800 sm:text-xl">
+                &ldquo;S&atilde;o 30 anos de hist&oacute;ria, de muito amor, dedica&ccedil;&atilde;o e trabalho.&rdquo;
+              </p>
+              <p className="mt-2 font-body text-[0.75rem] text-gray-400">
+                Fundamentada em uma rela&ccedil;&atilde;o s&oacute;lida com clientes, fornecedores e colaboradores.
+              </p>
+            </div>
+
+            {/* Texto história */}
+            <div className="flex-1">
+              <div className="mb-6 flex items-center gap-3">
+                <div className="h-px w-8 bg-verde-medio" />
+                <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
+                  Nossa Trajet&oacute;ria
+                </span>
+              </div>
+              <div className="space-y-4">
+                <p className="font-body text-[0.95rem] leading-[1.8] text-gray-600" style={{ textAlign: "justify" }}>
+                  Inicialmente constitu&iacute;da com o nome de Turim Insumos Agr&iacute;colas Ltda., a empresa foi fundada em 18 de maio de 1994. Do sonho de um grupo de empreendedores, que visualizou o ramo agr&iacute;cola para a regi&atilde;o Sudoeste do Paran&aacute; como grande linha mestra de desenvolvimento regional.
+                </p>
+                <p className="font-body text-[0.95rem] leading-[1.8] text-gray-600" style={{ textAlign: "justify" }}>
+                  O nome foi uma homenagem aos antepassados dos s&oacute;cios fundadores, vindos da Europa, especialmente, da It&aacute;lia. Em 1998 houve uma divis&atilde;o de atividades, e os s&oacute;cios permaneceram no ramo de Insumos Agr&iacute;colas, consolidando parcerias para expandir.
+                </p>
+                <p className="font-body text-[0.95rem] leading-[1.8] text-gray-600" style={{ textAlign: "justify" }}>
+                  Com organiza&ccedil;&atilde;o e empenho, a empresa estruturou-se e iniciou sua expans&atilde;o em 2005, gerando novas oportunidades de neg&oacute;cios. Assim, teve in&iacute;cio o Grupo Turim.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Timeline */}
+          <div className="mt-20">
+            <div className="mb-10 flex items-center gap-3">
+              <div className="h-px w-8 bg-verde-medio" />
+              <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
+                Marcos Importantes
+              </span>
+            </div>
+            <div className="grid gap-4 sm:grid-cols-5">
+              {timeline.map((m) => (
+                <div
+                  key={m.year}
+                  className="group rounded-2xl border border-gray-100 bg-gray-50/50 p-5 transition-all duration-300 hover:border-verde-medio/20 hover:bg-verde-medio/[0.03] hover:shadow-lg hover:shadow-verde-medio/5"
+                >
+                  <span className="block font-display text-2xl font-bold text-verde-medio">{m.year}</span>
+                  <div className="my-3 h-px w-8 bg-amarelo-claro/60" />
+                  <p className="font-body text-[0.78rem] leading-relaxed text-gray-500">{m.text}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ══════ DIRETORES ══════ */}
+      <section className="py-20 sm:py-24" style={{ background: "#F2F7F0" }}>
+        <div
+          className="mx-auto max-w-5xl"
+          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
+        >
+          <div className="mb-12">
+            <div className="mb-4 flex items-center gap-3">
+              <div className="h-px w-8 bg-verde-medio" />
+              <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
+                Lideran&ccedil;a
+              </span>
+            </div>
+            <h2 className="max-w-xl font-display text-2xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-3xl lg:text-4xl">
+              S&oacute;cio-Diretores do <span className="text-verde-medio">Grupo Turim</span>
+            </h2>
+            <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
+            <p className="mt-4 max-w-lg font-body text-[0.95rem] leading-relaxed text-gray-500">
+              As lideran&ccedil;as por tr&aacute;s do nosso sucesso.
+            </p>
+          </div>
+
+          <div className="grid gap-5 sm:grid-cols-2">
+            <div className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-sm">
+              <div className="relative h-72 w-full sm:h-80">
+                <Image src="/evento-diretores.webp" alt="Diretores e fam&iacute;lias" fill className="object-cover object-top" />
+              </div>
+              <div className="p-5">
+                <p className="font-body text-[0.85rem] font-semibold text-gray-800">Diretores e fam&iacute;lias</p>
+                <p className="mt-0.5 font-body text-[0.72rem] text-gray-400">Celebra&ccedil;&atilde;o 30 anos</p>
+              </div>
+            </div>
+            <div className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-sm">
+              <div className="relative h-72 w-full sm:h-80">
+                <Image src="/evento-socios2.webp" alt="S&oacute;cio-Diretores do Grupo Turim" fill className="object-cover object-top" />
+              </div>
+              <div className="p-5">
+                <p className="font-body text-[0.85rem] font-semibold text-gray-800">S&oacute;cio-Diretores</p>
+                <p className="mt-0.5 font-body text-[0.72rem] text-gray-400">Os 4 fundadores do Grupo Turim</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ══════ MISSÃO ══════ */}
+      <section className="relative overflow-hidden py-20 sm:py-24" style={{ background: "linear-gradient(160deg, #14432A 0%, #1B5E3B 60%, #1a6b45 100%)" }}>
+        <div
+          className="pointer-events-none absolute inset-0 opacity-[0.03]"
+          style={{ backgroundImage: "radial-gradient(circle, #fff 1px, transparent 1px)", backgroundSize: "20px 20px" }}
+        />
+        <div
+          className="relative z-10 mx-auto max-w-3xl text-center"
+          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
+        >
+          <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-claro">
+            Nossa Miss&atilde;o
+          </span>
+          <h2 className="mx-auto mt-4 max-w-2xl font-display text-xl font-bold italic leading-[1.3] text-white sm:text-2xl lg:text-3xl">
+            &ldquo;Nosso compromisso com o agroneg&oacute;cio nos impulsiona a um futuro promissor, fornecendo produtos e servi&ccedil;os com excel&ecirc;ncia e tecnologia de inova&ccedil;&atilde;o.&rdquo;
+          </h2>
+          <div className="mx-auto mt-5 h-0.5 w-12 bg-amarelo-claro" />
+          <p className="mx-auto mt-5 max-w-md font-body text-[0.9rem] leading-relaxed text-white/50">
+            S&atilde;o 30 anos dedicados ao setor, sempre evoluindo e realizando sonhos!
+          </p>
+        </div>
+      </section>
+
+      {/* ══════ VÍDEOS ══════ */}
+      <section className="bg-white py-20 sm:py-24">
+        <div
+          className="mx-auto max-w-4xl"
+          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
+        >
+          <div className="mb-10">
+            <div className="mb-4 flex items-center gap-3">
+              <div className="h-px w-8 bg-verde-medio" />
+              <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
+                V&iacute;deos
+              </span>
+            </div>
+            <h2 className="max-w-xl font-display text-2xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-3xl lg:text-4xl">
+              Assista aos nossos <span className="text-verde-medio">momentos</span>
+            </h2>
+            <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
+          </div>
+          <div className="overflow-hidden rounded-2xl border border-gray-100 shadow-sm">
+            <div className="relative aspect-video w-full">
+              <iframe
+                src={`https://www.youtube.com/embed/videoseries?list=${PLAYLIST_ID}`}
+                title="Playlist 30 Anos Grupo Turim"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="h-full w-full"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ══════ GALERIA ══════ */}
+      <section className="py-20 sm:py-24" style={{ background: "#F2F7F0" }}>
+        <div
+          className="mx-auto max-w-6xl"
+          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
+        >
+          <div className="mb-12">
+            <div className="mb-4 flex items-center gap-3">
+              <div className="h-px w-8 bg-verde-medio" />
+              <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
+                Galeria
+              </span>
+            </div>
+            <h2 className="max-w-xl font-display text-2xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-3xl lg:text-4xl">
+              Registros do <span className="text-verde-medio">evento</span>
+            </h2>
+            <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
+          </div>
+
+          {/* Bento grid */}
+          <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
+            {galeria.map((foto, i) => (
+              <div
+                key={i}
+                className={`group overflow-hidden rounded-2xl ${foto.span ? "col-span-2 lg:col-span-2" : ""}`}
+              >
+                <div className={`relative w-full overflow-hidden ${foto.span ? "h-48 sm:h-64 lg:h-72" : "h-40 sm:h-56"}`}>
+                  <Image
+                    src={foto.src}
+                    alt={`Evento 30 anos - ${i + 1}`}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ══════ CTA FINAL ══════ */}
+      <section className="bg-white py-16">
+        <div className="text-center">
+          <a
+            href="/"
+            className="inline-flex items-center gap-2 rounded-full bg-verde-medio px-8 py-3.5 font-body text-sm font-semibold text-white transition-all duration-300 hover:bg-verde-medio/80 hover:shadow-lg"
+          >
+            <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+              <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            Voltar ao In&iacute;cio
+          </a>
+        </div>
+      </section>
+    </main>
+  );
+}
