@@ -9,7 +9,7 @@ export default function Hero() {
       {/* Background image */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/hero-lp-turim.webp')" }}
+        style={{ backgroundImage: "url('/hero-bg.webp')" }}
       />
 
       {/* Overlays */}

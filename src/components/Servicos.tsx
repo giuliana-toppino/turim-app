@@ -144,9 +144,12 @@ export default function Servicos() {
       >
         {/* Header */}
         <div className="mb-14 max-w-2xl">
-          <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
-            Nossos Servi&#231;os
-          </span>
+          <div className="mb-4 flex items-center gap-3">
+            <div className="h-px w-8 bg-verde-medio" />
+            <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
+              Nossos Servi&#231;os
+            </span>
+          </div>
           <h2 className="mt-3 font-display text-3xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
             Solu&#231;&#245;es completas para o{" "}
             <span className="text-verde-medio">agroneg&#243;cio</span>
