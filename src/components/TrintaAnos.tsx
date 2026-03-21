@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 
 const timeline = [
@@ -22,7 +23,6 @@ const galeria = [
   { src: "/evento-bolo.webp" },
 ];
 
-const PLAYLIST_ID = "PLAYLIST_ID";
 
 export default function TrintaAnos() {
   return (
@@ -38,36 +38,30 @@ export default function TrintaAnos() {
         />
 
         <div
-          className="relative z-10 mx-auto flex w-full max-w-5xl flex-col items-center text-center"
+          className="relative z-10 mx-auto flex w-full max-w-6xl flex-col items-center text-center"
           style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
         >
-          <Image
-            src="/selo-30-anos.webp"
-            alt="Selo 30 anos Grupo Turim"
-            width={220}
-            height={220}
-            className="mb-8 h-auto w-40 sm:w-48 md:w-56"
-            priority
-          />
-
-          <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-amarelo-claro/30 px-4 py-1.5">
-            <span className="h-1.5 w-1.5 rounded-full bg-amarelo-claro" />
-            <span className="font-body text-[0.65rem] font-medium uppercase tracking-widest text-amarelo-claro">
-              1994 &mdash; 2024
+          <div className="flex flex-col items-center">
+            <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-amarelo-claro/30 px-4 py-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-amarelo-claro" />
+              <span className="font-body text-[0.65rem] font-medium uppercase tracking-widest text-amarelo-claro">
+                1994 &mdash; 2024
+              </span>
             </span>
-          </span>
 
-          <h1
-            className="max-w-2xl font-display font-bold leading-[1.08] tracking-tight text-white"
-            style={{ fontSize: "clamp(2rem, 4.5vw, 3.4rem)" }}
-          >
-            30 anos cultivando{" "}
-            <span className="text-amarelo-claro">excel&ecirc;ncia</span> no agroneg&oacute;cio
-          </h1>
+            <h1
+              className="max-w-2xl font-display font-bold leading-[1.08] tracking-tight text-white"
+              style={{ fontSize: "clamp(1.8rem, 4vw, 3.2rem)" }}
+            >
+              30 anos cultivando{" "}
+              <span className="text-amarelo-claro">excel&ecirc;ncia</span> no agroneg&oacute;cio
+            </h1>
 
-          <p className="mt-5 max-w-lg font-body text-[0.95rem] leading-relaxed text-white/50">
-            Do sonho de empreendedores no Sudoeste do Paran&aacute; a um grupo s&oacute;lido presente em 2 estados. Evoluindo e realizando sonhos.
-          </p>
+            <p className="mt-4 max-w-md font-body text-[0.95rem] leading-relaxed text-white/50">
+              Do sonho de empreendedores no Sudoeste do Paran&aacute; a um grupo s&oacute;lido presente em 2 estados. Evoluindo e realizando sonhos.
+            </p>
+          </div>
+
         </div>
       </section>
 
@@ -187,60 +181,43 @@ export default function TrintaAnos() {
       </section>
 
       {/* ══════ MISSÃO ══════ */}
-      <section className="relative overflow-hidden py-20 sm:py-24" style={{ background: "linear-gradient(160deg, #14432A 0%, #1B5E3B 60%, #1a6b45 100%)" }}>
+      <section className="relative overflow-hidden" style={{ background: "linear-gradient(160deg, #14432A 0%, #1B5E3B 60%, #1a6b45 100%)" }}>
         <div
-          className="pointer-events-none absolute inset-0 opacity-[0.03]"
-          style={{ backgroundImage: "radial-gradient(circle, #fff 1px, transparent 1px)", backgroundSize: "20px 20px" }}
-        />
-        <div
-          className="relative z-10 mx-auto max-w-3xl text-center"
-          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
+          className="mx-auto flex max-w-7xl flex-col lg:flex-row lg:items-stretch"
+          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)" }}
         >
-          <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-claro">
-            Nossa Miss&atilde;o
-          </span>
-          <h2 className="mx-auto mt-4 max-w-2xl font-display text-xl font-bold italic leading-[1.3] text-white sm:text-2xl lg:text-3xl">
-            &ldquo;Nosso compromisso com o agroneg&oacute;cio nos impulsiona a um futuro promissor, fornecendo produtos e servi&ccedil;os com excel&ecirc;ncia e tecnologia de inova&ccedil;&atilde;o.&rdquo;
-          </h2>
-          <div className="mx-auto mt-5 h-0.5 w-12 bg-amarelo-claro" />
-          <p className="mx-auto mt-5 max-w-md font-body text-[0.9rem] leading-relaxed text-white/50">
-            S&atilde;o 30 anos dedicados ao setor, sempre evoluindo e realizando sonhos!
-          </p>
+          {/* Texto */}
+          <div className="flex flex-1 flex-col justify-center py-16 sm:py-20 lg:py-24" style={{ paddingRight: "clamp(1.5rem, 3vw, 3rem)" }}>
+            <div className="mb-4 flex items-center gap-3">
+              <div className="h-px w-8 bg-verde-claro" />
+              <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-claro">
+                Nossa Miss&atilde;o
+              </span>
+            </div>
+            <h2 className="max-w-lg font-display text-xl font-bold italic leading-[1.3] text-white sm:text-2xl lg:text-3xl">
+              &ldquo;Nosso compromisso com o agroneg&oacute;cio nos impulsiona a um futuro promissor, fornecendo produtos e servi&ccedil;os com excel&ecirc;ncia e tecnologia de inova&ccedil;&atilde;o.&rdquo;
+            </h2>
+            <div className="mt-5 h-0.5 w-12 bg-amarelo-claro" />
+            <p className="mt-5 max-w-md font-body text-[0.9rem] leading-relaxed text-white/50">
+              S&atilde;o 30 anos dedicados ao setor, sempre evoluindo e realizando sonhos!
+            </p>
+          </div>
+
+          {/* Imagem */}
+          <div className="relative h-64 w-full sm:h-80 lg:h-auto lg:w-[45%]">
+            <Image
+              src="/missao-trator.webp"
+              alt="Trator no campo"
+              fill
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-black/30" />
+          </div>
         </div>
       </section>
 
       {/* ══════ VÍDEOS ══════ */}
-      <section className="bg-white py-20 sm:py-24">
-        <div
-          className="mx-auto max-w-4xl"
-          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
-        >
-          <div className="mb-10">
-            <div className="mb-4 flex items-center gap-3">
-              <div className="h-px w-8 bg-verde-medio" />
-              <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
-                V&iacute;deos
-              </span>
-            </div>
-            <h2 className="max-w-xl font-display text-2xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-3xl lg:text-4xl">
-              Assista aos nossos <span className="text-verde-medio">momentos</span>
-            </h2>
-            <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
-          </div>
-          <div className="overflow-hidden rounded-2xl border border-gray-100 shadow-sm">
-            <div className="relative aspect-video w-full">
-              <iframe
-                src={`https://www.youtube.com/embed/videoseries?list=${PLAYLIST_ID}`}
-                title="Playlist 30 Anos Grupo Turim"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-                className="h-full w-full"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-      </section>
+      <VideoSection />
 
       {/* ══════ GALERIA ══════ */}
       <section className="py-20 sm:py-24" style={{ background: "#F2F7F0" }}>
@@ -261,20 +238,28 @@ export default function TrintaAnos() {
             <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
           </div>
 
-          {/* Bento grid */}
-          <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
+          {/* Grid */}
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
             {galeria.map((foto, i) => (
               <div
                 key={i}
-                className={`group overflow-hidden rounded-2xl ${foto.span ? "col-span-2 lg:col-span-2" : ""}`}
+                className={`group relative overflow-hidden rounded-2xl border border-white/80 bg-white shadow-sm ${
+                  foto.span ? "col-span-2 row-span-2" : ""
+                }`}
               >
-                <div className={`relative w-full overflow-hidden ${foto.span ? "h-48 sm:h-64 lg:h-72" : "h-40 sm:h-56"}`}>
+                <div className={`relative w-full overflow-hidden ${foto.span ? "h-full min-h-[280px] sm:min-h-[360px]" : "h-44 sm:h-52"}`}>
                   <Image
                     src={foto.src}
                     alt={`Evento 30 anos - ${i + 1}`}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
+                  <div className="absolute inset-0 bg-black/0 transition-colors duration-300 group-hover:bg-black/20" />
+                  <div className="absolute bottom-0 left-0 right-0 translate-y-full p-3 transition-transform duration-300 group-hover:translate-y-0">
+                    <span className="rounded-full bg-black/50 px-3 py-1 font-body text-[0.65rem] text-white/80 backdrop-blur-sm">
+                      30 Anos Grupo Turim
+                    </span>
+                  </div>
                 </div>
               </div>
             ))}
@@ -297,5 +282,95 @@ export default function TrintaAnos() {
         </div>
       </section>
     </main>
+  );
+}
+
+/* ── Video Section ── */
+
+const videos = [
+  { id: "VIDEO_ID_1", title: "Festa 30 Anos", desc: "Comemora\u00E7\u00E3o dos 30 anos do Grupo Turim" },
+  { id: "VIDEO_ID_2", title: "Entrevista S\u00F3cio-Propriet\u00E1rio", desc: "Depoimento exclusivo" },
+  { id: "VIDEO_ID_3", title: "Depoimento Diretor", desc: "Diretor e s\u00F3cio-propriet\u00E1rio" },
+  { id: "VIDEO_ID_4", title: "Giovani Piovezana", desc: "Diretor e s\u00F3cio" },
+  { id: "VIDEO_ID_5", title: "Valdecir Schiochet", desc: "Entrevista especial" },
+  { id: "VIDEO_ID_6", title: "Grandes Marcas", desc: "Sucesso se constr\u00F3i em parceria" },
+];
+
+function VideoSection() {
+  const [activeVideo, setActiveVideo] = useState(0);
+
+  return (
+    <section className="bg-white py-20 sm:py-24">
+      <div
+        className="mx-auto max-w-6xl"
+        style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
+      >
+        <div className="mb-10">
+          <div className="mb-4 flex items-center gap-3">
+            <div className="h-px w-8 bg-verde-medio" />
+            <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
+              V&iacute;deos
+            </span>
+          </div>
+          <h2 className="max-w-xl font-display text-2xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-3xl lg:text-4xl">
+            Assista aos nossos <span className="text-verde-medio">momentos</span>
+          </h2>
+          <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
+        </div>
+
+        <div className="flex flex-col gap-4 lg:flex-row lg:gap-5">
+          {/* Player */}
+          <div className="flex-1 overflow-hidden rounded-2xl border border-gray-100 shadow-sm">
+            <div className="relative aspect-video w-full">
+              <iframe
+                key={videos[activeVideo].id}
+                src={`https://www.youtube.com/embed/${videos[activeVideo].id}?autoplay=0`}
+                title={videos[activeVideo].title}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="h-full w-full"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+          {/* Lista */}
+          <div className="flex flex-row gap-2 overflow-x-auto pb-2 lg:w-[280px] lg:flex-col lg:gap-0 lg:overflow-x-visible lg:overflow-y-auto lg:rounded-2xl lg:border lg:border-gray-100 lg:bg-gray-50/30 lg:pb-0">
+            <div className="hidden px-4 py-3 lg:block">
+              <span className="font-body text-[0.65rem] font-semibold uppercase tracking-wider text-gray-400">Playlist</span>
+            </div>
+            {videos.map((v, i) => (
+              <button
+                key={v.id}
+                onClick={() => setActiveVideo(i)}
+                className={`flex shrink-0 items-center gap-3 px-4 py-3 text-left transition-all duration-200 lg:w-full lg:border-l-2 ${
+                  activeVideo === i
+                    ? "rounded-xl bg-verde-medio/[0.06] lg:rounded-none lg:border-l-verde-medio lg:bg-verde-medio/[0.06]"
+                    : "rounded-xl border border-gray-100 lg:rounded-none lg:border-transparent lg:border-y-0 lg:border-r-0 hover:bg-gray-50"
+                }`}
+              >
+                <div className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[0.7rem] font-bold transition-colors ${
+                  activeVideo === i ? "bg-verde-medio text-white" : "bg-gray-200/60 text-gray-400"
+                }`}>
+                  {activeVideo === i ? (
+                    <svg className="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" /></svg>
+                  ) : (
+                    <span>{i + 1}</span>
+                  )}
+                </div>
+                <div className="min-w-0">
+                  <p className={`truncate font-body text-[0.78rem] font-semibold ${
+                    activeVideo === i ? "text-verde-medio" : "text-gray-700"
+                  }`}>
+                    {v.title}
+                  </p>
+                  <p className="truncate font-body text-[0.65rem] text-gray-400">{v.desc}</p>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
   );
 }
