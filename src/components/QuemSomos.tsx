@@ -51,7 +51,7 @@ export default function QuemSomos() {
               fill
               className="object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
+            <div className="absolute inset-0 bg-black/60 sm:bg-transparent sm:bg-gradient-to-t sm:from-black/70 sm:via-black/30 sm:to-transparent" />
           </div>
           <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8 lg:p-10">
             <div className="max-w-3xl">

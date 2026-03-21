@@ -13,7 +13,7 @@ export default function Hero() {
       />
 
       {/* Overlays */}
-      <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/15" />
+      <div className="absolute inset-0 bg-black/60 sm:bg-transparent sm:bg-gradient-to-r sm:from-black/80 sm:via-black/55 sm:to-black/15" />
       <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/50 to-transparent" />
 
       {/* ── Column layout: badge top · content center · stats bottom ── */}
