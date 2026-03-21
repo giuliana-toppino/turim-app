@@ -7,7 +7,7 @@ const servicos = [
   {
     title: "Defensivos Agr\u00EDcolas",
     desc: "Distribuidores Bayer\u00AE e UPL\u00AE para culturas de ver\u00E3o e inverno. Fungicidas, inseticidas, herbicidas, biol\u00F3gicos, inoculantes e produtos especiais para tecnologia de aplica\u00E7\u00E3o.",
-    img: "/servico-defensivos.png",
+    img: "/servico-defensivos.webp",
     benefits: [
       "Produtos das melhores marcas",
       "Aumento de produ\u00E7\u00E3o",
@@ -18,7 +18,7 @@ const servicos = [
   {
     title: "Fertilizantes",
     desc: "Linha completa de fertilizantes Yara, biofertilizantes e produtos especiais de libera\u00E7\u00E3o gradual. Micronutrientes, bioestimulantes, enraizadores e produtos para aumento de peso de gr\u00E3os. Aplica\u00E7\u00E3o via foliar, solo e/ou semente.",
-    img: "/servico-fertilizantes.png",
+    img: "/servico-fertilizantes.webp",
     benefits: [
       "Uniformidade acima da m\u00E9dia",
       "Qualidade para maior efic\u00E1cia",
@@ -30,7 +30,7 @@ const servicos = [
   {
     title: "Sementes",
     desc: "Comercializamos sementes de soja Agroeste\u00AE, Brasmax\u00AE, Dom Mario\u00AE, Nidera\u00AE, TMG\u00AE, Neogen\u00AE e demais marcas a escolha do cliente. Temos semente de milho Bayer\u00AE Monsanto\u00AE. Cultivares de feij\u00E3o e trigo de alta qualidade, e mix de culturas para cobertura de solo ou pastagem.",
-    img: "/servico-sementes.png",
+    img: "/servico-sementes.webp",
     benefits: [
       "Aumento de potencial produtivo",
       "Qualidade nas sementes",
@@ -41,7 +41,7 @@ const servicos = [
   {
     title: "Assist\u00EAncia T\u00E9cnica",
     desc: "Assist\u00EAncia t\u00E9cnica especializada para a realidade da regi\u00E3o, com uma equipe experiente com mais de trinta t\u00E9cnicos e agr\u00F4nomos no Sudoeste do Paran\u00E1 e quatro agr\u00F4nomos no Oeste de Santa Catarina.",
-    img: "/servico-assistencia.png",
+    img: "/servico-assistencia.webp",
     benefits: [
       "Maior efici\u00EAncia e seguran\u00E7a",
       "Profissionais capacitados",
@@ -52,7 +52,7 @@ const servicos = [
   {
     title: "Magnojet",
     desc: "Disponibilizamos a linha da Magnojet de pontas de pulverização e peças para seu implemento ou autopropelido. Tudo pensando em alta eficácia para seu investimento se transformar em mais produtividade.",
-    img: "/servico-pecas.png",
+    img: "/servico-pecas.webp",
     benefits: [
       "Produtos de qualidade",
       "Garantia",

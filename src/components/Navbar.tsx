@@ -39,7 +39,7 @@ export default function Navbar() {
             <div className={`relative transition-all duration-300 ${scrolled ? "h-8 md:h-9" : "h-10 md:h-12"}`}>
               {/* Logo colorida (base) — escudo sempre visível */}
               <Image
-                src="/logo-turim.png"
+                src="/logo-turim.webp"
                 alt="Grupo Turim"
                 width={180}
                 height={50}
@@ -48,7 +48,7 @@ export default function Navbar() {
               />
               {/* Logo branca por cima, recortada só no texto (esconde o escudo branco) */}
               <Image
-                src="/logo-turim.png"
+                src="/logo-turim.webp"
                 alt=""
                 width={180}
                 height={50}
@@ -110,7 +110,7 @@ export default function Navbar() {
       {mobileOpen && (
         <div className="mobile-menu-open fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#14432A]/[0.98] backdrop-blur-md">
           <div className="flex flex-col items-center gap-6 px-10">
-            <Image src="/turim-icon.png" alt="" width={52} height={52} className="mb-4 h-12 w-12 opacity-20" aria-hidden="true" />
+            <Image src="/turim-icon.webp" alt="" width={52} height={52} className="mb-4 h-12 w-12 opacity-20" aria-hidden="true" />
             {navLinks.map((link, i) => (
               <a
                 key={link.href}

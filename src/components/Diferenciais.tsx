@@ -35,7 +35,7 @@ const diferenciais = [
 
 export default function Diferenciais() {
   return (
-    <section className="relative overflow-hidden bg-white py-20 sm:py-24">
+    <section className="relative overflow-hidden py-20 sm:py-24" style={{ background: "#F2F7F0" }}>
       <div
         className="relative mx-auto max-w-7xl"
         style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
@@ -60,7 +60,7 @@ export default function Diferenciais() {
           {diferenciais.map(({ title, desc, icon }) => (
             <div
               key={title}
-              className="group rounded-2xl border border-gray-100 bg-gray-50/50 p-5 transition-all duration-300 hover:border-verde-medio/20 hover:bg-verde-medio/[0.03] hover:shadow-lg hover:shadow-verde-medio/5"
+              className="group rounded-2xl border border-white/80 bg-white p-5 shadow-sm transition-all duration-300 hover:border-verde-medio/20 hover:shadow-lg hover:shadow-verde-medio/5"
             >
               <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-verde-medio/10 transition-colors duration-300 group-hover:bg-verde-medio/15">
                 <svg className="h-5 w-5 text-verde-medio" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.6}>

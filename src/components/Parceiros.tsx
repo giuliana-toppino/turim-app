@@ -3,19 +3,19 @@
 import Image from "next/image";
 
 const parceiros = [
-  { name: "Bayer", logo: "/logo-bayer.png" },
-  { name: "UPL OpenAg", logo: "/logo-upl.png" },
-  { name: "Yara", logo: "/logo-yara.png" },
-  { name: "Agroeste", logo: "/logo-agroeste.png" },
-  { name: "Bionat", logo: "/logo-bionat.png" },
-  { name: "Zarcos Fertilizantes", logo: "/logo-zarcos.png" },
+  { name: "Bayer", logo: "/logo-bayer.webp" },
+  { name: "UPL OpenAg", logo: "/logo-upl.webp" },
+  { name: "Yara", logo: "/logo-yara.webp" },
+  { name: "Agroeste", logo: "/logo-agroeste.webp" },
+  { name: "Bionat", logo: "/logo-bionat.webp" },
+  { name: "Zarcos Fertilizantes", logo: "/logo-zarcos.webp" },
 ];
 
 export default function Parceiros() {
   const logos = [...parceiros, ...parceiros];
 
   return (
-    <section className="relative overflow-hidden border-y border-gray-100 bg-gray-50/50 py-12 sm:py-14">
+    <section className="relative overflow-hidden bg-white py-12 sm:py-14">
       <div
         className="mx-auto mb-8 max-w-7xl"
         style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
@@ -31,8 +31,8 @@ export default function Parceiros() {
 
       {/* Marquee */}
       <div className="group relative">
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-20 bg-gradient-to-r from-gray-50 to-transparent sm:w-32" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-20 bg-gradient-to-l from-gray-50 to-transparent sm:w-32" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-20 bg-gradient-to-r from-white to-transparent sm:w-32" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-20 bg-gradient-to-l from-white to-transparent sm:w-32" />
 
         <div className="marquee-track flex w-max gap-8 group-hover:[animation-play-state:paused] sm:gap-10">
           {logos.map((p, i) => (

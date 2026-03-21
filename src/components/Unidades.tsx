@@ -20,8 +20,8 @@ export default function Unidades() {
   return (
     <section
       id="unidades"
-      className="relative overflow-hidden bg-white"
-      style={{ padding: "clamp(4rem, 8vw, 7rem) 0" }}
+      className="relative overflow-hidden"
+      style={{ background: "#F2F7F0", padding: "clamp(4rem, 8vw, 7rem) 0" }}
     >
       <div
         className="relative mx-auto w-full max-w-7xl"
@@ -52,7 +52,7 @@ export default function Unidades() {
             {/* Foto da sede — sempre visível */}
             <div className="relative h-48 w-full overflow-hidden rounded-2xl sm:h-56">
               <Image
-                src="/unidade-matriz.png"
+                src="/unidade-matriz.webp"
                 alt="Sede Turim Insumos e Cereais — Pato Branco, PR"
                 fill
                 className="object-cover"
@@ -77,14 +77,14 @@ export default function Unidades() {
                     onClick={() => setActive(i)}
                     className={`group rounded-xl border text-left transition-all duration-300 ${
                       isActive
-                        ? "border-verde-medio/30 bg-verde-medio/[0.04] shadow-sm"
-                        : "border-gray-100 bg-gray-50/30 hover:border-verde-medio/15 hover:bg-verde-medio/[0.02]"
+                        ? "border-verde-medio/30 bg-white shadow-md shadow-verde-medio/5"
+                        : "border-white/80 bg-white shadow-sm hover:border-verde-medio/20 hover:shadow-md hover:shadow-verde-medio/5"
                     }`}
                   >
                     {/* Linha principal */}
                     <div className="flex items-center gap-3 px-4 py-3.5">
                       <div className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg transition-all duration-300 ${
-                        isActive ? "bg-verde-medio text-white" : "bg-gray-100 text-gray-400 group-hover:bg-verde-medio/10 group-hover:text-verde-medio"
+                        isActive ? "bg-verde-medio text-white" : "bg-verde-medio/10 text-gray-400 group-hover:text-verde-medio"
                       }`}>
                         <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
                           <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
@@ -99,7 +99,7 @@ export default function Unidades() {
                             {u.name}
                           </h4>
                           {u.isMatriz && (
-                            <span className="shrink-0 rounded bg-amarelo-claro/20 px-1.5 py-0.5 font-body text-[0.55rem] font-bold uppercase tracking-wider text-amarelo-claro/80">
+                            <span className="shrink-0 rounded bg-verde-medio/10 px-1.5 py-0.5 font-body text-[0.55rem] font-bold uppercase tracking-wider text-verde-medio">
                               Matriz
                             </span>
                           )}

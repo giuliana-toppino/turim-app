@@ -31,8 +31,8 @@ export default function QuemSomos() {
                 }}
               />
               <Image
-                src="/farmer-turim.jpg"
-                alt="Produtora rural parceira do Grupo Turim"
+                src="/equipe-turim.webp"
+                alt="Equipe do Grupo Turim"
                 width={500}
                 height={620}
                 className="relative z-10 h-auto w-full max-w-[420px] rounded-2xl object-cover shadow-xl"

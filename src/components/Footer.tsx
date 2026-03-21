@@ -27,14 +27,14 @@ export default function Footer() {
           <div className="max-w-xs lg:max-w-sm">
             <div className="relative h-12">
               <Image
-                src="/logo-turim.png"
+                src="/logo-turim.webp"
                 alt="Grupo Turim"
                 width={180}
                 height={50}
                 className="h-12 w-auto brightness-0 invert"
               />
               <Image
-                src="/logo-turim.png"
+                src="/logo-turim.webp"
                 alt=""
                 width={180}
                 height={50}
