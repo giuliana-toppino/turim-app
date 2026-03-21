@@ -179,6 +179,16 @@ body {
   animation: fadeIn 0.3s ease forwards;
 }
 
+/* ── Marquee (Parceiros) ── */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  animation: marquee 30s linear infinite;
+}
+
 /* ── Scrollbar ── */
 ::-webkit-scrollbar { width: 8px; }
 ::-webkit-scrollbar-track { background: #FAF7F0; }

@@ -49,6 +49,17 @@ const servicos = [
     ],
     cta: "Entre em contato (46) 3025-8950",
   },
+  {
+    title: "Magnojet",
+    desc: "Disponibilizamos a linha da Magnojet de pontas de pulverização e peças para seu implemento ou autopropelido. Tudo pensando em alta eficácia para seu investimento se transformar em mais produtividade.",
+    img: "/servico-pecas.png",
+    benefits: [
+      "Produtos de qualidade",
+      "Garantia",
+      "Procedência",
+    ],
+    cta: "Use e comprove os benefícios",
+  },
 ];
 
 const AUTOPLAY_INTERVAL = 5000;
@@ -198,7 +209,7 @@ export default function Servicos() {
               {/* Info */}
               <div className="flex flex-1 flex-col justify-center p-8 lg:p-12">
                 <span className="font-body text-[0.65rem] font-medium uppercase tracking-[0.2em] text-verde-claro">
-                  0{active + 1} / 04
+                  0{active + 1} / 0{servicos.length}
                 </span>
 
                 <h3 className="mt-3 font-display text-2xl font-bold text-white sm:text-3xl">

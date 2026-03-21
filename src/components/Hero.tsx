@@ -30,7 +30,7 @@ export default function Hero() {
           >
             <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F7D85A]" />
             <span className="font-body text-[0.68rem] font-medium tracking-widest text-[#F7D85A] sm:text-[0.72rem]">
-              Cultivando com excelência desde 2010
+              Cultivando com excelência desde 1994
             </span>
           </div>
         </div>
@@ -104,7 +104,7 @@ export default function Hero() {
         >
           <div className="flex items-start gap-8 sm:gap-14 lg:gap-20">
             {[
-              { value: "10+", label: "Anos de Experiência" },
+              { value: "30+", label: "Anos de Experiência" },
               { value: "500+", label: "Clientes Atendidos" },
               { value: "100%", label: "Compromisso" },
             ].map((stat) => (
