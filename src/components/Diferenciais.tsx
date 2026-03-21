@@ -56,11 +56,11 @@ export default function Diferenciais() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6 lg:gap-5">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6 lg:gap-5">
           {diferenciais.map(({ title, desc, icon }) => (
             <div
               key={title}
-              className="group rounded-2xl border border-white/80 bg-white p-5 shadow-sm transition-all duration-300 hover:border-verde-medio/20 hover:shadow-lg hover:shadow-verde-medio/5"
+              className="group rounded-2xl border border-white/80 bg-white p-4 sm:p-5 shadow-sm transition-all duration-300 hover:border-verde-medio/20 hover:shadow-lg hover:shadow-verde-medio/5"
             >
               <div className="mb-3 flex h-11 w-11 items-center justify-center rounded-xl bg-verde-medio/10 transition-colors duration-300 group-hover:bg-verde-medio/15">
                 <svg className="h-5 w-5 text-verde-medio" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.6}>

@@ -94,10 +94,7 @@ export default function SobreNos() {
 
           <h2
             data-reveal
-            style={{
-              fontSize: "clamp(2rem, 4vw, 3.2rem)",
-              animationDelay: "200ms",
-            }}
+            style={{ fontSize: "clamp(1.6rem, 4vw, 3.2rem)", animationDelay: "200ms" }}
             className="max-w-2xl font-display font-bold leading-[1.1] tracking-tight text-gray-900"
           >
             Uma história de{" "}

@@ -166,13 +166,13 @@ export default function Unidades() {
 
         {/* Filiais — grid */}
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {filiais.map((u) => (
+          {filiais.map((u, i) => (
             <div
               key={u.name}
               className="group overflow-hidden rounded-2xl border border-white/80 bg-white shadow-sm transition-all duration-300 hover:border-verde-medio/20 hover:shadow-lg hover:shadow-verde-medio/5"
             >
               {/* Imagem */}
-              <div className="relative h-40 w-full overflow-hidden">
+              <div className="relative h-36 sm:h-40 w-full overflow-hidden">
                 <Image
                   src={u.img}
                   alt={u.name}

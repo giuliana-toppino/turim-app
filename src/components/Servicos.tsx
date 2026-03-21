@@ -165,7 +165,7 @@ export default function Servicos() {
               <button
                 key={s.title}
                 onClick={() => handleSelect(i)}
-                className={`relative flex shrink-0 items-center gap-3 overflow-hidden rounded-2xl px-5 py-3.5 text-left transition-all duration-300 ${
+                className={`relative flex shrink-0 items-center gap-2 sm:gap-3 overflow-hidden rounded-2xl px-3 py-2.5 sm:px-5 sm:py-3.5 text-left transition-all duration-300 ${
                   active === i
                     ? "bg-green-forest shadow-lg"
                     : "bg-gray-50 hover:bg-gray-100"
@@ -178,12 +178,12 @@ export default function Servicos() {
                     style={{ width: `${progress * 100}%` }}
                   />
                 )}
-                <div className={`relative h-12 w-12 shrink-0 overflow-hidden rounded-xl ${
+                <div className={`relative h-9 w-9 sm:h-12 sm:w-12 shrink-0 overflow-hidden rounded-lg sm:rounded-xl ${
                   active === i ? "ring-2 ring-white/30" : "ring-1 ring-gray-200"
                 }`}>
                   <Image src={s.img} alt={s.title} fill className="object-cover" />
                 </div>
-                <span className={`font-body text-[0.85rem] font-semibold transition-colors duration-300 ${
+                <span className={`font-body text-[0.72rem] sm:text-[0.85rem] font-semibold transition-colors duration-300 ${
                   active === i ? "text-white" : "text-gray-600"
                 }`}>
                   {s.title}

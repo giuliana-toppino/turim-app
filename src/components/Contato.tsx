@@ -133,7 +133,7 @@ export default function Contato() {
           </div>
 
           {/* Info da Matriz */}
-          <div className="lg:w-[380px] lg:shrink-0">
+          <div className="w-full lg:w-[380px] lg:shrink-0">
             <div
               className="overflow-hidden rounded-2xl"
               style={{ background: "linear-gradient(160deg, #14432A 0%, #1B5E3B 100%)" }}

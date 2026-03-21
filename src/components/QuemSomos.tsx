@@ -44,7 +44,6 @@ export default function QuemSomos() {
 
         {/* Bloco principal: imagem com texto sobreposto */}
         <div className="relative overflow-hidden rounded-3xl">
-          {/* Imagem */}
           <div className="relative h-72 w-full sm:h-96 lg:h-[420px]">
             <Image
               src="/equipe-turim.webp"
@@ -54,8 +53,6 @@ export default function QuemSomos() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
           </div>
-
-          {/* Texto sobre a imagem */}
           <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8 lg:p-10">
             <div className="max-w-3xl">
               <p className="font-body text-[0.9rem] leading-relaxed text-white/80 sm:text-[0.95rem]">
@@ -70,7 +67,7 @@ export default function QuemSomos() {
         </div>
 
         {/* Pilares */}
-        <div className="mt-6 grid gap-4 sm:grid-cols-3">
+        <div className="mt-6 grid gap-4 grid-cols-1 sm:grid-cols-3">
           {pilares.map(({ title, desc, icon }) => (
             <div
               key={title}
