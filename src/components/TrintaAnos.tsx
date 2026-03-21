@@ -119,11 +119,11 @@ export default function TrintaAnos() {
                 Marcos Importantes
               </span>
             </div>
-            <div className="grid gap-4 sm:grid-cols-5">
+            <div className="grid gap-4 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5">
               {timeline.map((m) => (
                 <div
                   key={m.year}
-                  className="group rounded-2xl border border-gray-100 bg-gray-50/50 p-5 transition-all duration-300 hover:border-verde-medio/20 hover:bg-verde-medio/[0.03] hover:shadow-lg hover:shadow-verde-medio/5"
+                  className="group rounded-2xl border border-gray-100 bg-gray-50/50 p-4 sm:p-5 transition-all duration-300 hover:border-verde-medio/20 hover:bg-verde-medio/[0.03] hover:shadow-lg hover:shadow-verde-medio/5"
                 >
                   <span className="block font-display text-2xl font-bold text-verde-medio">{m.year}</span>
                   <div className="my-3 h-px w-8 bg-amarelo-claro/60" />
@@ -157,18 +157,18 @@ export default function TrintaAnos() {
             </p>
           </div>
 
-          <div className="grid gap-5 sm:grid-cols-2">
+          <div className="grid gap-4 sm:grid-cols-2 sm:gap-5">
             <div className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-sm">
-              <div className="relative h-72 w-full sm:h-80">
+              <div className="relative h-52 w-full sm:h-72 lg:h-80">
                 <Image src="/evento-diretores.webp" alt="Diretores e fam&iacute;lias" fill className="object-cover object-top" />
               </div>
-              <div className="p-5">
+              <div className="p-4 sm:p-5">
                 <p className="font-body text-[0.85rem] font-semibold text-gray-800">Diretores e fam&iacute;lias</p>
                 <p className="mt-0.5 font-body text-[0.72rem] text-gray-400">Celebra&ccedil;&atilde;o 30 anos</p>
               </div>
             </div>
             <div className="overflow-hidden rounded-2xl border border-white/80 bg-white shadow-sm">
-              <div className="relative h-72 w-full sm:h-80">
+              <div className="relative h-52 w-full sm:h-72 lg:h-80">
                 <Image src="/evento-socios2.webp" alt="S&oacute;cio-Diretores do Grupo Turim" fill className="object-cover object-top" />
               </div>
               <div className="p-5">
@@ -184,7 +184,7 @@ export default function TrintaAnos() {
       <section className="relative overflow-hidden" style={{ background: "linear-gradient(160deg, #14432A 0%, #1B5E3B 60%, #1a6b45 100%)" }}>
         <div
           className="mx-auto flex max-w-7xl flex-col lg:flex-row lg:items-stretch"
-          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)" }}
+          style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 0px)" }}
         >
           {/* Texto */}
           <div className="flex flex-1 flex-col justify-center py-16 sm:py-20 lg:py-24" style={{ paddingRight: "clamp(1.5rem, 3vw, 3rem)" }}>
@@ -243,11 +243,11 @@ export default function TrintaAnos() {
             {galeria.map((foto, i) => (
               <div
                 key={i}
-                className={`group relative overflow-hidden rounded-2xl border border-white/80 bg-white shadow-sm ${
-                  foto.span ? "col-span-2 row-span-2" : ""
+                className={`group relative overflow-hidden rounded-xl sm:rounded-2xl border border-white/80 bg-white shadow-sm ${
+                  foto.span ? "col-span-2 sm:row-span-2" : ""
                 }`}
               >
-                <div className={`relative w-full overflow-hidden ${foto.span ? "h-full min-h-[280px] sm:min-h-[360px]" : "h-44 sm:h-52"}`}>
+                <div className={`relative w-full overflow-hidden ${foto.span ? "h-48 sm:h-full sm:min-h-[360px]" : "h-36 sm:h-52"}`}>
                   <Image
                     src={foto.src}
                     alt={`Evento 30 anos - ${i + 1}`}
@@ -335,7 +335,7 @@ function VideoSection() {
           </div>
 
           {/* Lista */}
-          <div className="flex flex-row gap-2 overflow-x-auto pb-2 lg:w-[280px] lg:flex-col lg:gap-0 lg:overflow-x-visible lg:overflow-y-auto lg:rounded-2xl lg:border lg:border-gray-100 lg:bg-gray-50/30 lg:pb-0">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:flex lg:w-[280px] lg:flex-col lg:gap-0 lg:overflow-y-auto lg:rounded-2xl lg:border lg:border-gray-100 lg:bg-gray-50/30">
             <div className="hidden px-4 py-3 lg:block">
               <span className="font-body text-[0.65rem] font-semibold uppercase tracking-wider text-gray-400">Playlist</span>
             </div>
@@ -343,7 +343,7 @@ function VideoSection() {
               <button
                 key={v.id}
                 onClick={() => setActiveVideo(i)}
-                className={`flex shrink-0 items-center gap-3 px-4 py-3 text-left transition-all duration-200 lg:w-full lg:border-l-2 ${
+                className={`flex items-center gap-2 sm:gap-3 px-3 py-2.5 sm:px-4 sm:py-3 text-left transition-all duration-200 lg:w-full lg:border-l-2 ${
                   activeVideo === i
                     ? "rounded-xl bg-verde-medio/[0.06] lg:rounded-none lg:border-l-verde-medio lg:bg-verde-medio/[0.06]"
                     : "rounded-xl border border-gray-100 lg:rounded-none lg:border-transparent lg:border-y-0 lg:border-r-0 hover:bg-gray-50"
