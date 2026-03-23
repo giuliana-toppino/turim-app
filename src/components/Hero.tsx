@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section
       id="inicio"
-      className="relative flex min-h-[60vh] flex-col overflow-hidden sm:min-h-[70vh]"
+      className="relative flex min-h-screen flex-col overflow-hidden"
     >
       {/* Background image */}
       <div
