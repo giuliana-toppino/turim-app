@@ -12,6 +12,9 @@ const timeline = [
 ];
 
 const galeria = [
+  { src: "/evento-equipe2.jpeg", span: true },
+  { src: "/evento-premiacao.jpeg" },
+  { src: "/evento-equipe3.jpeg" },
   { src: "/evento-brinde.webp", span: true },
   { src: "/evento-socios2.webp" },
   { src: "/evento-aplausos.webp" },
@@ -288,12 +291,13 @@ export default function TrintaAnos() {
 /* ── Video Section ── */
 
 const videos = [
-  { id: "VIDEO_ID_1", title: "Festa 30 Anos", desc: "Comemora\u00E7\u00E3o dos 30 anos do Grupo Turim" },
-  { id: "VIDEO_ID_2", title: "Entrevista S\u00F3cio-Propriet\u00E1rio", desc: "Depoimento exclusivo" },
-  { id: "VIDEO_ID_3", title: "Depoimento Diretor", desc: "Diretor e s\u00F3cio-propriet\u00E1rio" },
-  { id: "VIDEO_ID_4", title: "Giovani Piovezana", desc: "Diretor e s\u00F3cio" },
-  { id: "VIDEO_ID_5", title: "Valdecir Schiochet", desc: "Entrevista especial" },
-  { id: "VIDEO_ID_6", title: "Grandes Marcas", desc: "Sucesso se constr\u00F3i em parceria" },
+  { id: "U2RVYBqZWsI", title: "Festa 30 Anos", desc: "Comemora\u00E7\u00E3o dos 30 anos do Grupo Turim" },
+  { id: "1JkIuEWNUak", title: "Elias Benato", desc: "S\u00F3cio-propriet\u00E1rio do Grupo Turim" },
+  { id: "o87-5smQR-E", title: "Sinauri Bedin", desc: "Diretor e s\u00F3cio-propriet\u00E1rio" },
+  { id: "AX984yGRY3w", title: "Giovani Piovezana", desc: "Diretor e s\u00F3cio-propriet\u00E1rio" },
+  { id: "F8ReCEQNTrY", title: "Festa 30 Anos - TV Sudoeste", desc: "Produ\u00E7\u00E3o: TV Sudoeste" },
+  { id: "o4qFTqYVsDs", title: "Grandes Marcas", desc: "Sucesso se constr\u00F3i em parceria" },
+  { id: "tEsSAlzmRiY", title: "Grupo Turim", desc: "30 anos atendendo o agroneg\u00F3cio" },
 ];
 
 function VideoSection() {
