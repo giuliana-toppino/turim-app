@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: "Grupo Turim | Insumos e Cereais",
   description:
     "Representação comercial de produtos agrícolas, prestação de serviços, assessoria na atividade agrícola, comércio de cereais e transportes.",
+  icons: {
+    icon: "/turim-icon.webp",
+  },
 };
 
 export default function RootLayout({
