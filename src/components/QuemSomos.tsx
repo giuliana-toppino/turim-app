@@ -46,7 +46,7 @@ export default function QuemSomos() {
         <div className="relative overflow-hidden rounded-3xl">
           <div className="relative h-72 w-full sm:h-96 lg:h-[420px]">
             <Image
-              src="/equipe-turim.webp"
+              src="/equipe.webp"
               alt="Equipe do Grupo Turim"
               fill
               className="object-cover"
@@ -56,7 +56,7 @@ export default function QuemSomos() {
           <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8 lg:p-10">
             <div className="max-w-3xl">
               <p className="font-body text-[0.9rem] leading-relaxed text-white/80 sm:text-[0.95rem]">
-                O Grupo Turim tem como objetivo impulsionar o desenvolvimento do agroneg&oacute;cio,
+                OverwgtewgewGrupo Turim tem como objetivo impulsionar o desenvolvimento do agroneg&oacute;cio,
                 oferecendo solu&ccedil;&otilde;es que contribuam para o aumento da produtividade e a
                 gera&ccedil;&atilde;o de resultados consistentes no campo. Com atua&ccedil;&atilde;o pautada
                 na proximidade com o produtor, buscamos entender as necessidades de cada cliente para
