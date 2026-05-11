@@ -2,34 +2,34 @@
 
 const diferenciais = [
   {
-    title: "Atendimento Personalizado",
-    desc: "Solu\u00E7\u00F5es sob medida para cada produtor",
-    icon: "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z",
+    title: "A recomendação sempre vem antes da venda",
+    desc: "Cada lavoura exige recomendações específicas, baseadas em diagnóstico e no resultado do produtor. Sempre.",
+    icon: "M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4",
   },
   {
-    title: "+30 Anos no Agro",
-    desc: "Experi\u00EAncia consolidada desde 1994",
-    icon: "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z",
+    title: "Presença que continua depois da venda",
+    desc: "Visita regular a cada 10 dias. Suporte em fins de semana, feriados e madrugadas. A lavoura manda, a equipe atende.",
+    icon: "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z",
   },
   {
-    title: "Marcas L\u00EDderes",
-    desc: "Bayer, UPL, Yara e outras refer\u00EAncias",
-    icon: "M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z",
+    title: "Um agrônomo que conhece a sua história",
+    desc: "Cada produtor tem ao lado um profissional com o histórico completo da sua área — resultados, correções, erros e acertos de cada safra.",
+    icon: "M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z",
   },
   {
-    title: "Equipe T\u00E9cnica",
-    desc: "Agr\u00F4nomos e t\u00E9cnicos especializados",
+    title: "A prova antes da decisão",
+    desc: "Para quem precisa ver para acreditar: testes comparativos na própria lavoura. O resultado fala por si mesmo — sem argumento de venda.",
     icon: "M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z",
   },
   {
-    title: "Log\u00EDstica Integrada",
-    desc: "Entrega \u00E1gil em toda a regi\u00E3o",
-    icon: "M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0",
+    title: `${new Date().getFullYear() - 1994} anos na mesma região`,
+    desc: "Empresas comprometidas com o produtor duram décadas. A longevidade é a prova mais concreta de que o modelo funciona.",
+    icon: "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z",
   },
   {
-    title: "Foco em Resultados",
-    desc: "Produtividade e rentabilidade no campo",
-    icon: "M13 7h8m0 0v8m0-8l-8 8-4-4-6 6",
+    title: "7 unidades no Sudoeste do PR e Oeste de SC",
+    desc: "Estrutura logística e equipe técnica distribuída pela região — para que o atendimento chegue antes do problema.",
+    icon: "M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7",
   },
 ];
 
@@ -49,8 +49,8 @@ export default function Diferenciais() {
             </span>
           </div>
           <h2 className="max-w-2xl font-display text-3xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
-            Nossos{" "}
-            <span className="text-verde-medio">Diferenciais</span>
+            O que muda quando você tem um{" "}
+            <span className="text-verde-medio">parceiro técnico de verdade</span>
           </h2>
           <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
         </div>

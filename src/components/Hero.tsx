@@ -34,7 +34,7 @@ export default function Hero() {
             >
               <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#F7D85A]" />
               <span className="font-body text-[0.68rem] font-medium tracking-widest text-[#F7D85A] sm:text-[0.72rem]">
-                Cultivando com excelência desde 1994
+                Há {new Date().getFullYear() - 1994} anos no campo, do seu lado
               </span>
             </div>
             <h1
@@ -44,9 +44,8 @@ export default function Hero() {
                 animationDelay: "260ms",
               }}
             >
-              <span className="sm:whitespace-nowrap">Representação Comercial</span>
-              <br />
-              e <span className="text-[#6BC2A0]">Agronegócio</span>
+              Evoluindo e{" "}
+              <span className="text-[#6BC2A0]">realizando sonhos</span>
             </h1>
 
             <p
@@ -57,9 +56,9 @@ export default function Hero() {
                 animationDelay: "380ms",
               }}
             >
-              Representação comercial de produtos agrícolas, assessoria
-              especializada, comércio de cereais e insumos. Atendemos produtores
-              rurais com excelência e compromisso há mais de uma década.
+              O Grupo Turim vai além do produto. Acompanha sua lavoura.
+              Da análise do solo à colheita — com agrônomos que conhecem
+              a sua área, a sua história e o seu resultado.
             </p>
           </div>
 
@@ -72,14 +71,14 @@ export default function Hero() {
               href="#contato"
               className="inline-flex items-center gap-3 rounded-full bg-[#3E9A7A] px-6 py-3 font-body text-sm font-semibold text-white transition-all duration-300 hover:bg-[#2d7a62] hover:-translate-y-0.5 hover:shadow-xl sm:px-8 sm:py-3.5"
             >
-              Solicitar Orçamento
+              Fale com um técnico
             </a>
 
             <a
               href="#servicos"
               className="inline-flex items-center rounded-full border border-white/30 bg-white/10 px-6 py-3 font-body text-sm font-medium text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/20 hover:border-white/50 hover:-translate-y-0.5 sm:px-8 sm:py-3.5"
             >
-              Ver Serviços
+              Conheça o método
             </a>
           </div>
         </div>
@@ -91,20 +90,22 @@ export default function Hero() {
         >
           <div className="flex items-start gap-6 sm:gap-14 lg:gap-20">
             {[
-              { value: "30+", label: "Anos de Experiência" },
-              { value: "500+", label: "Clientes Atendidos" },
-              { value: "100%", label: "Compromisso" },
+              { value: `${new Date().getFullYear() - 1994} Anos de Campo`, label: "Presença contínua desde 1994 no Sudoeste do PR e Oeste de SC" },
+              { value: "7 Unidades", label: "Estrutura distribuída para atender perto de onde você produz" },
+              { value: "Aqui, ninguém decide sozinho", label: "" },
             ].map((stat) => (
               <div key={stat.value} className="flex flex-col">
                 <span
                   className="font-display font-bold text-[#F7D85A]"
-                  style={{ fontSize: "clamp(1.8rem, 3.5vw, 3rem)" }}
+                  style={{ fontSize: "clamp(0.9rem, 1.6vw, 1.3rem)" }}
                 >
                   {stat.value}
                 </span>
-                <span className="mt-0.5 font-body text-[0.58rem] font-light uppercase tracking-[0.15em] text-white/45 sm:text-[0.65rem]">
-                  {stat.label}
-                </span>
+                {stat.label && (
+                  <span className="mt-0.5 font-body text-[0.58rem] font-light leading-snug text-white/65 sm:text-[0.65rem]">
+                    {stat.label}
+                  </span>
+                )}
               </div>
             ))}
           </div>

@@ -48,7 +48,7 @@ export default function TrintaAnos() {
             <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-amarelo-claro/30 px-4 py-1.5">
               <span className="h-1.5 w-1.5 rounded-full bg-amarelo-claro" />
               <span className="font-body text-[0.65rem] font-medium uppercase tracking-widest text-amarelo-claro">
-                1994 &mdash; 2024
+                1994 &mdash; 2026
               </span>
             </span>
 
@@ -56,7 +56,7 @@ export default function TrintaAnos() {
               className="max-w-2xl font-display font-bold leading-[1.08] tracking-tight text-white"
               style={{ fontSize: "clamp(1.8rem, 4vw, 3.2rem)" }}
             >
-              30 anos cultivando{" "}
+              {new Date().getFullYear() - 1994} anos cultivando{" "}
               <span className="text-amarelo-claro">excel&ecirc;ncia</span> no agroneg&oacute;cio
             </h1>
 

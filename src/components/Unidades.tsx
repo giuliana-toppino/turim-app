@@ -96,11 +96,12 @@ export default function Unidades() {
             </span>
           </div>
           <h2 className="max-w-2xl font-display text-3xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
-            Nossas <span className="text-verde-medio">Unidades</span>
+            Perto de você.{" "}
+            <span className="text-verde-medio">No campo.</span>
           </h2>
           <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
           <p className="mt-4 max-w-lg font-body text-[0.95rem] leading-relaxed text-gray-500">
-            7 unidades em 2 estados, atendendo o Sudoeste do Paran&aacute; e o Oeste de Santa Catarina.
+            7 unidades em 2 estados, distribuídas no Sudoeste do Paraná e Oeste de Santa Catarina. Onde quer que você esteja, tem uma equipe Turim por perto.
           </p>
         </div>
 

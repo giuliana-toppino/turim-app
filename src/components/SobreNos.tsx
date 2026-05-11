@@ -246,7 +246,7 @@ export default function SobreNos() {
 
             <div className="shrink-0 rounded-2xl border border-verde-medio/15 bg-verde-medio/[0.03] px-8 py-6 lg:px-10">
               <p className="font-display text-lg font-semibold italic leading-snug text-gray-800 sm:text-xl">
-                &ldquo;São 30 anos de história, de muito amor,
+                &ldquo;São {new Date().getFullYear() - 1994} anos de história, de muito amor,
                 <br className="hidden sm:block" />
                 dedicação e trabalho.&rdquo;
               </p>

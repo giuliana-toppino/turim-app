@@ -5,60 +5,46 @@ import Image from "next/image";
 
 const servicos = [
   {
-    title: "Defensivos Agr\u00EDcolas",
-    desc: "Distribuidores Bayer\u00AE e UPL\u00AE para culturas de ver\u00E3o e inverno. Fungicidas, inseticidas, herbicidas, biol\u00F3gicos, inoculantes e produtos especiais para tecnologia de aplica\u00E7\u00E3o.",
+    title: "Defensivos Agrícolas",
+    desc: "Distribuidores Bayer® e UPL®. Fungicidas, inseticidas, herbicidas, biológicos e inoculantes — com posicionamento técnico baseado no histórico da sua lavoura.",
     img: "/servico-defensivos.webp",
-    benefits: [
-      "Produtos das melhores marcas",
-      "Aumento de produ\u00E7\u00E3o",
-      "Alimentos seguros",
-    ],
-    cta: "Use e comprove os benef\u00EDcios",
+    benefits: [],
+    cta: "",
   },
   {
     title: "Fertilizantes",
-    desc: "Linha completa de fertilizantes Yara, biofertilizantes e produtos especiais de libera\u00E7\u00E3o gradual. Micronutrientes, bioestimulantes, enraizadores e produtos para aumento de peso de gr\u00E3os. Aplica\u00E7\u00E3o via foliar, solo e/ou semente.",
+    desc: "Correção e nutrição com base em análise real do solo. A recomendação certa, no momento certo, para o resultado aparecer na colheita.",
     img: "/servico-fertilizantes.webp",
-    benefits: [
-      "Uniformidade acima da m\u00E9dia",
-      "Qualidade para maior efic\u00E1cia",
-      "Seguran\u00E7a no processo de aduba\u00E7\u00E3o",
-      "Maior produtividade e rentabilidade",
-    ],
-    cta: "Use e comprove os benef\u00EDcios",
+    benefits: [],
+    cta: "",
   },
   {
     title: "Sementes",
-    desc: "Comercializamos sementes de soja Agroeste\u00AE, Brasmax\u00AE, Dom Mario\u00AE, Nidera\u00AE, TMG\u00AE, Neogen\u00AE e demais marcas a escolha do cliente. Temos semente de milho Bayer\u00AE Monsanto\u00AE. Cultivares de feij\u00E3o e trigo de alta qualidade, e mix de culturas para cobertura de solo ou pastagem.",
+    desc: "Cultivares adaptadas ao solo, ao clima e ao sistema de manejo da região. Selecionadas com embasamento técnico e histórico de resultados locais.",
     img: "/servico-sementes.webp",
-    benefits: [
-      "Aumento de potencial produtivo",
-      "Qualidade nas sementes",
-      "Maior lucratividade",
-    ],
-    cta: "Use e comprove os benef\u00EDcios",
+    benefits: [],
+    cta: "",
   },
   {
-    title: "Assist\u00EAncia T\u00E9cnica",
-    desc: "Assist\u00EAncia t\u00E9cnica especializada para a realidade da regi\u00E3o, com uma equipe experiente com mais de trinta t\u00E9cnicos e agr\u00F4nomos no Sudoeste do Paran\u00E1 e quatro agr\u00F4nomos no Oeste de Santa Catarina.",
+    title: "Assistência Técnica Agronômica",
+    desc: "O método Turim: diagnóstico completo, planejamento de safra, acompanhamento a cada 10 dias e avaliação de resultado ao final de cada ciclo. Presença real. Histórico acumulado. Resultado comprovado.",
     img: "/servico-assistencia.webp",
-    benefits: [
-      "Maior efici\u00EAncia e seguran\u00E7a",
-      "Profissionais capacitados",
-      "Planejamento",
-    ],
-    cta: "Entre em contato (46) 3025-8950",
+    benefits: [],
+    cta: "",
+  },
+  {
+    title: "Produtos Biológicos",
+    desc: "Manejo biológico e recuperação da saúde do solo. Soluções modernas com a orientação técnica de quem conhece a realidade da sua área.",
+    img: "/servico-biologicos.webp",
+    benefits: [],
+    cta: "",
   },
   {
     title: "Magnojet",
-    desc: "Disponibilizamos a linha da Magnojet de pontas de pulverização e peças para seu implemento ou autopropelido. Tudo pensando em alta eficácia para seu investimento se transformar em mais produtividade.",
+    desc: "Peças e tecnologias de aplicação para quem quer eficiência e precisão no campo.",
     img: "/servico-pecas.webp",
-    benefits: [
-      "Produtos de qualidade",
-      "Garantia",
-      "Procedência",
-    ],
-    cta: "Use e comprove os benefícios",
+    benefits: [],
+    cta: "",
   },
 ];
 
@@ -151,10 +137,13 @@ export default function Servicos() {
             </span>
           </div>
           <h2 className="mt-3 font-display text-3xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
-            Solu&#231;&#245;es completas para o{" "}
-            <span className="text-verde-medio">agroneg&#243;cio</span>
+            Tudo que a lavoura precisa.{" "}
+            <span className="text-verde-medio">Com quem conhece a sua área.</span>
           </h2>
           <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
+          <p className="mt-4 font-body text-[0.9rem] leading-relaxed text-gray-500">
+            O produtor encontra aqui um portfólio completo — sempre com orientação técnica antes de qualquer indicação.
+          </p>
         </div>
 
         {/* Layout: tabs em cima + conteúdo embaixo */}

@@ -38,10 +38,13 @@ export default function Contato() {
             </span>
           </div>
           <h2 className="mt-3 font-display text-3xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
-            Entre em{" "}
-            <span className="text-verde-medio">contato</span>
+            Fale com um{" "}
+            <span className="text-verde-medio">técnico</span>
           </h2>
           <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
+          <p className="mt-4 font-body text-[0.9rem] leading-relaxed text-gray-500">
+            Quer planejar a próxima safra? Tem alguma dúvida sobre a lavoura? Nossa equipe atende você — com diagnóstico de verdade.
+          </p>
         </div>
 
         <div className="flex flex-col gap-12 lg:flex-row lg:gap-16">

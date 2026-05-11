@@ -20,13 +20,20 @@ export default function Parceiros() {
         className="mx-auto mb-8 max-w-7xl"
         style={{ paddingLeft: "clamp(1.5rem, 5vw, 5rem)", paddingRight: "clamp(1.5rem, 5vw, 5rem)" }}
       >
-        <div className="flex items-center gap-3">
+        <div className="mb-4 flex items-center gap-3">
           <div className="h-px w-8 bg-verde-medio" />
           <span className="font-body text-[0.7rem] font-medium uppercase tracking-[0.2em] text-verde-medio">
             Nossos Parceiros
           </span>
-          <div className="h-px flex-1 bg-gray-200" />
         </div>
+        <h2 className="max-w-2xl font-display text-3xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
+          Acesso às melhores{" "}
+          <span className="text-verde-medio">tecnologias do mercado</span>
+        </h2>
+        <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
+        <p className="mt-4 max-w-2xl font-body text-[0.9rem] leading-relaxed text-gray-500">
+          Distribuidor autorizado Bayer®. Representante Agroeste e UPL®. As melhores marcas — com a orientação técnica de quem conhece a sua lavoura.
+        </p>
       </div>
 
       {/* Marquee */}

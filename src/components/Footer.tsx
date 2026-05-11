@@ -44,7 +44,7 @@ export default function Footer() {
               />
             </div>
             <p className="mt-5 font-body text-[0.82rem] leading-relaxed text-white/40">
-              Qualidade para você produzir acima da média. Desde 1994 impulsionando o agronegócio no Sudoeste do Paraná.
+              Evoluindo e realizando sonhos — Desde 1994.
             </p>
             <div className="mt-5 h-px w-full bg-white/10" />
           </div>

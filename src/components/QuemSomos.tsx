@@ -4,18 +4,18 @@ import Image from "next/image";
 
 const pilares = [
   {
-    title: "Qualidade",
-    desc: "Produtos e servi\u00E7os das melhores marcas do mercado",
+    title: "Diagnóstico antes da venda",
+    desc: "Cada recomendação nasce de análise real — baseada em diagnóstico e no resultado do produtor.",
     icon: "M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z",
   },
   {
-    title: "Confian\u00E7a",
-    desc: "Rela\u00E7\u00E3o s\u00F3lida com clientes e fornecedores",
+    title: "Presença constante no campo",
+    desc: "Visitas a cada 10 dias. Disponível em fins de semana, feriados e madrugadas. Porque a lavoura exige.",
     icon: "M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z",
   },
   {
-    title: "Resultado",
-    desc: "Foco em produtividade e rentabilidade no campo",
+    title: "Histórico que orienta cada decisão",
+    desc: "Cada área tem seu registro. Cada safra alimenta a próxima decisão com segurança.",
     icon: "M13 7h8m0 0v8m0-8l-8 8-4-4-6 6",
   },
 ];
@@ -36,31 +36,34 @@ export default function QuemSomos() {
             </span>
           </div>
           <h2 className="max-w-2xl font-display text-3xl font-bold leading-[1.1] tracking-tight text-gray-900 sm:text-4xl lg:text-5xl">
-            Qualidade para voc&ecirc;{" "}
-            <span className="text-verde-medio">produzir acima da m&eacute;dia</span>
+            Mais que fornecedores.{" "}
+            <span className="text-verde-medio">Parceiros de safra.</span>
           </h2>
           <div className="mt-3 h-1 w-16 rounded-full bg-verde-medio/40" />
         </div>
 
-        {/* Bloco principal: imagem com texto sobreposto */}
-        <div className="relative overflow-hidden rounded-3xl">
-          <div className="relative h-72 w-full sm:h-96 lg:h-[420px]">
-            <Image
-              src="/equipe.webp"
-              alt="Equipe do Grupo Turim"
-              fill
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-black/60 sm:bg-transparent sm:bg-gradient-to-t sm:from-black/70 sm:via-black/30 sm:to-transparent" />
-          </div>
-          <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8 lg:p-10">
-            <div className="max-w-3xl">
-              <p className="font-body text-[0.9rem] leading-relaxed text-white/80 sm:text-[0.95rem]">
-                OverwgtewgewGrupo Turim tem como objetivo impulsionar o desenvolvimento do agroneg&oacute;cio,
-                oferecendo solu&ccedil;&otilde;es que contribuam para o aumento da produtividade e a
-                gera&ccedil;&atilde;o de resultados consistentes no campo. Com atua&ccedil;&atilde;o pautada
-                na proximidade com o produtor, buscamos entender as necessidades de cada cliente para
-                entregar valor de forma estrat&eacute;gica e eficiente.
+        {/* Bloco principal: imagem + texto lado a lado */}
+        <div className="overflow-hidden rounded-3xl bg-white shadow-sm">
+          <div className="flex flex-col lg:flex-row">
+            {/* Imagem */}
+            <div className="relative h-72 w-full shrink-0 sm:h-96 lg:h-auto lg:w-[50%]">
+              <Image
+                src="/equipe.webp"
+                alt="Equipe do Grupo Turim"
+                fill
+                className="object-cover"
+              />
+            </div>
+            {/* Texto */}
+            <div className="flex flex-col justify-center p-8 lg:p-12">
+              <p className="font-body text-[0.9rem] leading-relaxed text-gray-600 sm:text-[0.95rem]">
+                Desde 1994, o Grupo Turim atua no Sudoeste do Paraná e Oeste de Santa Catarina com um modelo diferente: primeiro o diagnóstico, depois a recomendação. Primeiro o resultado do produtor, depois qualquer interesse comercial.
+              </p>
+              <p className="mt-4 font-body text-[0.9rem] leading-relaxed text-gray-600 sm:text-[0.95rem]">
+                São {new Date().getFullYear() - 1994} anos de visitas regulares, histórico acumulado de área por área, e uma equipe de agrônomos que conhece a terra dos nossos clientes tão bem quanto eles mesmos.
+              </p>
+              <p className="mt-4 font-body text-[0.9rem] font-semibold leading-relaxed text-verde-medio sm:text-[0.95rem]">
+                Aqui, ninguém decide sozinho.
               </p>
             </div>
           </div>
